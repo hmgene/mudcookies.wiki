@@ -2,4 +2,4 @@ We will place education materials and reports here
 
 | keyword | description | links |
 | :-: | :-: | :-: |
-| cell-identification benchmark | provide R and snakemake workflow | [article](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1795-z )[github](https://github.com/tabdelaal/scRNAseq_Benchmark) |
+| cell-identification benchmark | provide R and snakemake workflow for 22 classification methods, Zheng 68K dataset contains 11 immune cell populations which are harder to differentiate, particularly the T cell compartment (6 out of 11 cell populations | [article](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1795-z ), [github](https://github.com/tabdelaal/scRNAseq_Benchmark) |
