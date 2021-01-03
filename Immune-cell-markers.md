@@ -32,9 +32,11 @@
 | M-MDSC | more prominent monocytic MDSC | |  [1][1] |
 | B | B cell | CD20 CD19 CD138 STAT3 | [1][1] |
 | BREG | regulatory B cell | IL10 | [1][1] |
-| TAMC | tumor-associated mast cell |  [1][1] |
+| TAMC | tumor-associated mast cell |  [NatRevCancer2020] |
 
 [ref][ref]
 [ref]: ref
 
-[ a1 ]: The immune contexture and Immunoscore in cancer prognosis and therapeutic efficacy [NatRevCancer2020](https://www.nature.com/articles/s41568-020-0285-7)
+[ a1 ]: The immune contexture and Immunoscore in cancer prognosis and therapeutic efficacy 
+
+[NatRevCancer2020]: https://www.nature.com/articles/s41568-020-0285-7
