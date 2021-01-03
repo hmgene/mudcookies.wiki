@@ -17,6 +17,7 @@
 | id | name | feature |
  | :- |:- |:- |
 | TRM| tissue-resident memory T cell | CD8A CD69 ITGAE(CD103) ITGA1(CD49a)|
+| TCM| central memory T cell | CD8A CD62L CCR7 |
 | TH1 | T helper 1 cell | |
 | TH2 | T helper 2 cell | |
 | TH17 | T helper 17 cell | |
