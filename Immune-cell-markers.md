@@ -12,25 +12,26 @@
 |ILC | innate lymphoid cells | - |
 
 
-- The immune contexture and Immunoscore in cancer prognosis and therapeutic efficacy | [NatRevCancer2020](https://www.nature.com/articles/s41568-020-0285-7)
 
-| id | name | feature |
- | :- |:- |:- |
-| TRM| tissue-resident memory T cell | CD8A CD69 ITGAE(CD103) ITGA1(CD49a)|
-| TCM| central memory T cell | CD8A CD62L CCR7 |
-| TH1 | T helper 1 cell | |
-| TH2 | T helper 2 cell | |
-| TH17 | T helper 17 cell | |
-| TREG | regulatory T cell |  CD4 IL2RA(CD25) FOXP3 |
-| TFH | T follicular helper cell | CD4 CXCR5 |
-| Neutrophile | Neutrophile | CEACAM8(CD66b) CXCL5 | 
-| NK | Natural killer cell | CD96 | 
-| M1 | Macrophage 1 | IL-12 |
-| M2 | Macrophage 2 | IL-10 TGFB |
-| TAM | Tumor-associated macrophage | CD14 CD40 CD68 | 
-| MDSC | Myeloid-derived suppressor cells | IDO1 | 
-| PMN-MDSC | neutrophil-like granulocytic or polymorphonuclear MDSC | OLR1 |
-| M-MDSC | more prominent monocytic MDSC | | 
-| B | B cell | CD20 CD19 CD138 STAT3 |
-| BREG | regulatory B cell | IL10 |
-| TAMC | tumor-associated mast cell | 
+| id | name | feature | link |
+ | :- |:- |:- | :- |
+| TRM| tissue-resident memory T cell | CD8A CD69 ITGAE(CD103) ITGA1(CD49a)| [1][1] |
+| TCM| central memory T cell | CD8A CD62L CCR7 | [1][1] |
+| TH1 | T helper 1 cell | | [1][1] |
+| TH2 | T helper 2 cell | | [1][1] |
+| TH17 | T helper 17 cell | | [1][1] |
+| TREG | regulatory T cell |  CD4 IL2RA(CD25) FOXP3 | [1][1] |
+| TFH | T follicular helper cell | CD4 CXCR5 | [1][1] |
+| Neutrophile | Neutrophile | CEACAM8(CD66b) CXCL5 |  [1][1] |
+| NK | Natural killer cell | CD96 |  [1][1] |
+| M1 | Macrophage 1 | IL-12 | [1][1] |
+| M2 | Macrophage 2 | IL-10 TGFB | [1][1] |
+| TAM | Tumor-associated macrophage | CD14 CD40 CD68 |  [1][1] |
+| MDSC | Myeloid-derived suppressor cells | IDO1 |  [1][1] |
+| PMN-MDSC | neutrophil-like granulocytic or polymorphonuclear MDSC | OLR1 | [1][1] |
+| M-MDSC | more prominent monocytic MDSC | |  [1][1] |
+| B | B cell | CD20 CD19 CD138 STAT3 | [1][1] |
+| BREG | regulatory B cell | IL10 | [1][1] |
+| TAMC | tumor-associated mast cell |  [1][1] |
+
+[1]: The immune contexture and Immunoscore in cancer prognosis and therapeutic efficacy [NatRevCancer2020](https://www.nature.com/articles/s41568-020-0285-7)
