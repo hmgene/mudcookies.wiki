@@ -1,10 +1,12 @@
-<script type="text/javascript" async
-src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.2/MathJax.js? 
-config=TeX-MML-AM_CHTML"
-</script>
 
-$$x_{1,2} = \frac{-b \pm \sqrt{b^2-4ac}}{2b}.$$
+- [NatRev2020](https://www.nature.com/articles/s41577-019-0263-z#article-info)
+- TRM [PNAS2020](https://www.pnas.org/content/117/22/12306)
+- The immune contexture and Immunoscore in cancer prognosis and therapeutic efficacy | [NatRev2020](https://www.nature.com/articles/s41568-020-0285-7)
 
-|celltype |feature | links|
-|TRM | | [](https://www.nature.com/articles/s41577-019-0263-z#article-info)|
-|
+
+| id | name | feature |
+|TRM |  tissue-resident memory T cell | CD8A CD69 ITGAE(CD103) ITGA1(CD49a)|
+|TPM | peripheral memory T cell | |
+|TEM| effector memory T cell | | 
+|B | resident memory B cell | CD69 CXCR3 | 
+|ILC | innate lymphoid cells | 
