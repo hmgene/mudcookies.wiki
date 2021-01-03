@@ -15,6 +15,7 @@
 - The immune contexture and Immunoscore in cancer prognosis and therapeutic efficacy | [NatRevCancer2020](https://www.nature.com/articles/s41568-020-0285-7)
 
 | id | name | feature |
+ | :- |:- |:- |
 | TRM| tissue-resident memory T cell | CD8A CD69 ITGAE(CD103) ITGA1(CD49a)|
 | TH1 | T helper 1 cell | |
 | TH2 | T helper 2 cell | |
