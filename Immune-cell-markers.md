@@ -15,7 +15,7 @@
 
 | id | name | feature | link |
  | :- |:- |:- | :- |
-| TRM| tissue-resident memory T cell | CD8A CD69 ITGAE(CD103) ITGA1(CD49a)| [1][1] |
+| TRM| tissue-resident memory T cell | CD8A CD69 ITGAE(CD103) ITGA1(CD49a)| [1] |
 | TCM| central memory T cell | CD8A CD62L CCR7 | [1][1] |
 | TH1 | T helper 1 cell | | [1][1] |
 | TH2 | T helper 2 cell | | [1][1] |
@@ -34,7 +34,7 @@
 | BREG | regulatory B cell | IL10 | [1][1] |
 | TAMC | tumor-associated mast cell |  [NatRevCancer2020] |
 
-[1]: https://www.nature.com/articles/s41568-020-0285-7
-
 
 [1]: The immune contexture and Immunoscore in cancer prognosis and therapeutic efficacy 
+
+[1]: https://www.nature.com/articles/s41568-020-0285-7
