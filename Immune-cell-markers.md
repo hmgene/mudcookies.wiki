@@ -36,5 +36,8 @@
 
 
 [1]: The immune contexture and Immunoscore in cancer prognosis and therapeutic efficacy 
+[2]: Single-cell RNA sequencing demonstrates the molecular and cellular reprogramming of metastatic lung adenocarcinoma
 
 [1]: https://www.nature.com/articles/s41568-020-0285-7
+[2]: https://www.nature.com/articles/s41467-020-16164-1
+
