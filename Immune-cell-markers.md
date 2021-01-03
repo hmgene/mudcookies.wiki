@@ -34,6 +34,7 @@
 | BREG | regulatory B cell | IL10 | [1][1] |
 | TAMC | tumor-associated mast cell |  [NatRevCancer2020] |
 
+[1]: https://www.nature.com/articles/s41568-020-0285-7
 
-[NatRevCancer2020] : The immune contexture and Immunoscore in cancer prognosis and therapeutic efficacy 
-[NatRevCancer2020]: https://www.nature.com/articles/s41568-020-0285-7
+
+[1]: The immune contexture and Immunoscore in cancer prognosis and therapeutic efficacy 
