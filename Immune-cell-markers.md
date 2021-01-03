@@ -22,8 +22,14 @@
 | TH17 | T helper 17 cell | |
 | TREG | regulatory T cell |  CD4 IL2RA(CD25) FOXP3 |
 | TFH | T follicular helper cell | CD4 CXCR5 |
-| Neutrophile | Neutrophile | CXCL5 | 
+| Neutrophile | Neutrophile | CEACAM8(CD66b) CXCL5 | 
 | NK | Natural killer cell | CD96 | 
 | M1 | Macrophage 1 | IL-12 |
 | M2 | Macrophage 2 | IL-10 TGFB |
 | TAM | Tumor-associated macrophage | CD14 CD40 CD68 | 
+| MDSC | Myeloid-derived suppressor cells | IDO1 | 
+| PMN-MDSC | neutrophil-like granulocytic or polymorphonuclear MDSC | OLR1 |
+| M-MDSC | more prominent monocytic MDSC | | 
+| B | B cell | CD20 CD19 CD138 STAT3 |
+| BREG | regulatory B cell | IL10 |
+| TAMC | tumor-associated mast cell | 
