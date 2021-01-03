@@ -20,7 +20,7 @@
 | TH1 | T helper 1 cell | | [1][1] |
 | TH2 | T helper 2 cell | | [1][1] |
 | TH17 | T helper 17 cell | | [1][1] |
-| TREG | regulatory T cell |  CD4 IL2RA(CD25) FOXP3 | [1][1] |
+| TREG | regulatory T cell |  CD4 IL2RA(CD25) FOXP3 | [a][1] |
 | TFH | T follicular helper cell | CD4 CXCR5 | [1][1] |
 | Neutrophile | Neutrophile | CEACAM8(CD66b) CXCL5 |  [1][1] |
 | NK | Natural killer cell | CD96 |  [1][1] |
