@@ -1,3 +1,8 @@
+```
+## download https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-020-16164-1/MediaObjects/41467_2020_16164_MOESM5_ESM.xlsx 
+## convert it using 
+perl -npe 'chomp;$_=~s/^|\t|$/\|/g; $_.="\n"'
+```
 |Cell types|Genes|PMID|
 |-|-|-|
 |Epithelial cells|EPCAM, KRT19, CDH1, KRT18|28474673, 31067475|
