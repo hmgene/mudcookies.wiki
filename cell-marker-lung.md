@@ -1,7 +1,7 @@
 
 
 
-Obtained from [NatCom2020](https://www.nature.com/articles/s41467-020-16164-1) 
+Obtained from TableS2 of [NatCom2020](https://www.nature.com/articles/s41467-020-16164-1) 
 |Cell types|Genes|PMID|
 |-|-|-|
 |Epithelial cells|EPCAM, KRT19, CDH1, KRT18|28474673, 31067475|
