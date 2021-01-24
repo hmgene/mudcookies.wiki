@@ -1,3 +1,5 @@
-* SingleR Visualization: https://comphealth.ucsf.edu/app/singler
-* celldex details: https://bioconductor.org/packages/3.12/data/experiment/vignettes/celldex/inst/doc/userguide.html 
-* SingleR reference: Aran, D., A. P. Looney, L. Liu, E. Wu, V. Fong, A. Hsu, S. Chak, et al. 2019. “Reference-based analysis of lung single-cell sequencing reveals a transitional profibrotic macrophage.” Nat. Immunol. 20 (2): 163–72.
+| name | synopsis | links |
+| - |- |
+| SingleR Visualization | cross clustering, cell proportions, differential test | https://comphealth.ucsf.edu/app/singler |
+| celldex details | reference details for human and mouse cell types | https://bioconductor.org/packages/3.12/data/experiment/vignettes/celldex/inst/doc/userguide.html |
+ 
