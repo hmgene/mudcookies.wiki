@@ -12,7 +12,7 @@ PMID:30515169
 
 ## CD8 T-cell cycling
 | state  | CD45RA | CD27 | CCR7 |
-| :- | - | - |
+| :- | - | - | - |
 | initial |  +  | +  |  |
 | naive | + | + | + |
 | Tem | - | - | - |
