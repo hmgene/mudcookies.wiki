@@ -1,5 +1,7 @@
-PMID:30515169
+## Beyond conventional immune-checkpoint inhibition - novel immunotherapies for renal cell carcinoma [PMID:33437048](https://pubmed.ncbi.nlm.nih.gov/33437048/)
 
+## PMID:30515169
+### table 1
 | cell_type | feature | description |
 | :- | :- | :- |
 | Tem | CX3CR1, CD127, TBET, BLIMP1, ID2, STAT4 | handling infections arising within peripheral organs due to their cytotoxicity and ability to localize tissues, CD127, IL-7 alpha chain, |
@@ -10,7 +12,7 @@ PMID:30515169
 | Tbet+/Emoes- | KLRG1, TBET | |
 | Tnaive | CD45RA, CD27, CCR7 | |
 
-## CD8 T-cell cycling
+### CD8 T-cell cycling
 | state  | CD45RA | CD27 | CCR7 |
 | :- | - | - | - |
 | initial |  +  | +  |  |
