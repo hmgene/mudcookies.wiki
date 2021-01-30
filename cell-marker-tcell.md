@@ -6,7 +6,7 @@
 | anti-inflammatory cytokines | CXCR4, CXCL12| |
 | immune metabolic pathways | IDO1, A2AR, CD39, CD73 | |
 
-Todo: summarize [supplementary table 1]( https://static-content.springer.com/esm/art%3A10.1038%2Fs41571-020-00455-z/MediaObjects/41571_2020_455_MOESM1_ESM.pdf )
+Todo: summarize [supplementary table 1]( https://static-content.springer.com/esm/art%3A10.1038%2Fs41571-020-00455-z/MediaObjects/41571_2020_455_MOESM1_ESM.pdf ), reverse profiling of patient with this target makers is circularly significant 
  
 ### Fig3:
 | T-cell | RCC or Macrophage |
