@@ -4,6 +4,7 @@ We will place literatures and education materials
 
 | keyword | description | links |
 | :-- | :- | :-: |
+| single-cell technologies, immunotherapy | Applying high-dimensional single-cell technologies to the analysis of cancer immunotherapy | [PMID: 33277626](https://pubmed.ncbi.nlm.nih.gov/33277626/) |
 | T-cell definition | reviewed T-cell markers | [PMID: 30515169](https://pubmed.ncbi.nlm.nih.gov/30515169/)  | 
 | RCC immunotheraphy review | RCC-specific immune cycles, TIM-3+ exhausted CD8+T (T-0), partially exhausted CD8+T (T-1) and PD-1+CD4+T (T-18),CD39–CD73–adenosine (detect extracelullar ATP), cGAS/STING (detect cytosolic DNA)  | [natureRev2020]( https://www.nature.com/articles/s41571-020-00455-z ) |
 | cell-identification benchmark | Classification performance depends on dataset complexity. Prior knowledge is limitedly improve the performance. This benchmark provides R and snakemake workflow for 22 classification methods. SVM_rejection is the winner, but **I like scPred because it corrects batch using harmony**.  Zheng 68K dataset contains 11 immune cell populations which are harder to differentiate, particularly the T cell compartment (6 out of 11 cell populations | [article](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1795-z ), [github](https://github.com/tabdelaal/scRNAseq_Benchmark) |
