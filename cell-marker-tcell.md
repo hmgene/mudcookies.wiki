@@ -1,4 +1,8 @@
 ## Beyond conventional immune-checkpoint inhibition - novel immunotherapies for renal cell carcinoma [PMID:33437048](https://pubmed.ncbi.nlm.nih.gov/33437048/)
+| cell_type | feature | description |
+| :- | :- | :- |
+| antitumor CD8-Tcell | TCF1,PD1, TIM3- LAG3- | antitumor signal |
+
 
 ## PMID:30515169
 ### table 1
