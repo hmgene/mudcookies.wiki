@@ -1,5 +1,13 @@
-## Beyond conventional immune-checkpoint inhibition - novel immunotherapies for renal cell carcinoma [PMID:33437048](https://pubmed.ncbi.nlm.nih.gov/33437048/)
+## [PMID:33437048](https://pubmed.ncbi.nlm.nih.gov/33437048/)
+| name | features | description |
+| inhibitory immune checkpoints | TIM3, LAG3, TIGIT |  |
+| stimulatory immune checkpoints | 4-1BB, OX40  | |
+| pro-inflammatory cytokines | IL-2, IL12 | |
+| anti-inflammatory cytokines | CXCR4, CXCL12| |
+| immune metabolic pathways | IDO1, A2AR, CD39, CD73 | |
 
+Todo: summarize [supplementary table 1]( https://static-content.springer.com/esm/art%3A10.1038%2Fs41571-020-00455-z/MediaObjects/41571_2020_455_MOESM1_ESM.pdf )
+ 
 ### Fig3:
 | T-cell | RCC or Macrophage |
 | - | - |
@@ -13,12 +21,6 @@
 | LAG3 | HLA class II |
 | TIM3 | Galectin-9 |
 |TIGIT | PVR, nectin-2 |
-
-
-
-| cell_type | feature | description |
-| :- | :- | :- |
-| antitumor CD8-Tcell | TCF1,PD1, TIM3- LAG3- | antitumor signal |
 
 
 ## PMID:30515169
