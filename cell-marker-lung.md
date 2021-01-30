@@ -1,7 +1,24 @@
+## [PMID: 29297499](https://pubmed.ncbi.nlm.nih.gov/29297499/)
+- Title : Differential regulation of the transcriptomic and secretomic landscape of sensor and effector functions of human airway epithelial cells
+
+Table 1: 
+| cell_type | gene | PMID |
+|-|-|-|
+| Basal cells |	KRT5, TP63, KRT14, PDPN, NGFR, LGALS1, ITGA6, ITGB4, LAMA3, LAMB3, KRT15, S100A2, NPPC, BCAM, DST | Main airway stem cells — regeneration, repair of epithelial lining |
+| Suprabasal cells | KRT5, TP63 low, KRT19, NOTCH3 | Intermediate between basal and club cells |
+| Secretory — club and goblet cells | SCGB1A1 (club cells), MUC5AC (goblet cells), MUC5B, TFF3, SCGB3A1, BPIFB1, MSMB, SLPI, WFDC2 | Secretion of mucus, antimicrobial and anti-inflammatory peptides |
+| Deuterosomal cells | DEUP1/CCDC67, FOXJ1, FOXN4, CDC20B | Precursor of ciliated cell characterized by genes critical to centriole amplification |
+| Ciliated cells | FOXJ1, PIFO, TPPP3, SNTN, FAM183A, LRRIQ1, DNAH12, C20orf85, SNTN, CAPS, TUBB4B, DNAH5, TSPAN1 | Clearance of mucus and debris |
+| Mucous-ciliated cells | FOXJ1, MUC5AC | Differentiation intermediate between goblet and ciliated cells in homeostatic and diseased airways |
+| Ionocyte | FOXI1, CFTR, ASCL3, RARRES2 | Ion transport, fluid and pH regulation |
+| Pulmonary neuroendocrine cells | ASCL1, CHGA, CGRP, INSM1, HOXB5 | Environmental sensor — signals to CNS |
+| Tuft/brush cells | DCLK1, RGS13, POU2F3, ASCL2, LRMP | Immune and taste sensor, leukotriene synthesis, links to type 2 immunity |
+| Hillock cells	| KRT13, KRT4 | Transitional cell type between basal and secretory; located in stratified, non-ciliated structures with high cell turnover; postulated to play a role in squamous barrier function and immunomodulation |
 
 
 
-Obtained from TableS2 of [NatCom2020](https://www.nature.com/articles/s41467-020-16164-1) [googledrive](https://docs.google.com/spreadsheets/d/1l5pMSTe3B5suKhT9ODz8cxjmjhq0-8WwUp82RjPlC7s/edit#gid=0)
+## [NatCom2020](https://www.nature.com/articles/s41467-020-16164-1)
+Obtained from TableS2 of  [googledrive](https://docs.google.com/spreadsheets/d/1l5pMSTe3B5suKhT9ODz8cxjmjhq0-8WwUp82RjPlC7s/edit#gid=0)
 |Cell types|Genes|PMID|
 |-|-|-|
 |Epithelial cells|EPCAM, KRT19, CDH1, KRT18|28474673, 31067475|
