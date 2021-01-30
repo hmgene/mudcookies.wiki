@@ -2,6 +2,7 @@
 
 ### Fig3:
 | T-cell | RCC or Macrophage |
+| - | - |
 | OX40 | OX40L |
 | 4-1BB | 4-1BBL |
 | TCR | HLA class I |
