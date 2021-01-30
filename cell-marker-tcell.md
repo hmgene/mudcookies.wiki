@@ -1,4 +1,20 @@
 ## Beyond conventional immune-checkpoint inhibition - novel immunotherapies for renal cell carcinoma [PMID:33437048](https://pubmed.ncbi.nlm.nih.gov/33437048/)
+
+### Fig3:
+| T-cell | RCC or Macrophage |
+| OX40 | OX40L |
+| 4-1BB | 4-1BBL |
+| TCR | HLA class I |
+|PSGL1 | VISTA |
+| KIR3DL3 | HHLA2 |
+| CTLA4 | CD80, CD86 |
+| PD1 | PD-L1, PD-L2 |
+| LAG3 | HLA class II |
+| TIM3 | Galectin-9 |
+|TIGIT | PVR, nectin-2 |
+
+
+
 | cell_type | feature | description |
 | :- | :- | :- |
 | antitumor CD8-Tcell | TCF1,PD1, TIM3- LAG3- | antitumor signal |
