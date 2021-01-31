@@ -1,9 +1,10 @@
-
-## [PMID: 29297499](https://pubmed.ncbi.nlm.nih.gov/29297499/)
-- Title : Differential regulation of the transcriptomic and secretomic landscape of sensor and effector functions of human airway epithelial cells
+##Todo
+- https://pubmed.ncbi.nlm.nih.gov/29297499/
+- immune response, exosomal communication and tissue homeostasis. TLR, TNFR1, and IFNGR ligation  https://www.nature.com/articles/mi2017100
 
 ## Regulation of immune responses by the airway epithelial cell landscape
 [NatRevImm2021](https://www.nature.com/articles/s41577-020-00477-9?fbclid=IwAR3DXHzpHRyE_avs0PvVtMPq-TApdNBr4VBdEArLJhcJmnZEEEBWFrzXoOM)
+
 [Table 1](https://www.nature.com/articles/s41577-020-00477-9/tables/1)
 | cell_type | gene | PMID |
 |-|-|-|
