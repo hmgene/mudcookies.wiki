@@ -1,5 +1,10 @@
 https://onlinelibrary.wiley.com/doi/full/10.1002/eji.201343751
-
+| name | genes | description |
+| -|-|-|
+| TN | CD28,CD27,CD127,CD132,CD38,ITGAL(CD11A),CXCR4, CD130 | |
+| TSCM | CD28,CD27,CD122,CD132,ITGAL,CD58,CD99,CD62L,CCR4,CD130||
+| TCM | CD28,CD27,CD127,PD1,CD122,CD132,ITGAL,CD58,CD99,CD62L,CCR4,CCR5,CCR6,CCR9,CCR10,CXCR3,CXCR4,CLA,IL18R1||
+| TTM | 
 
 ## [PMID:33437048](https://pubmed.ncbi.nlm.nih.gov/33437048/)
 | name | features | description |
