@@ -1,3 +1,23 @@
+## Pan T-cell from PBMC
+ref: https://www.miltenyibiotec.com/US-en/resources/macs-handbook/human-cells-and-organs/human-cell-types/pan-t-cells-human.html
+| name | feature | description |
+|-|-|-|
+|T cell | CD45,CD3,CD2,CD5,CD6 | |
+|CD4+T | CD45,CD3,CD4 ||
+|CD4+CD25+Treg|CD45,CD3,CD4,CD25| |
+|CD8+T | CD3,CD8 ||
+|TCRgamma/delta+T | g/dTCR,CD3 ||
+|NKT|CD45,CD3,CD56,CD16,NK1.1,granzyme||
+|double-negative T| a/bTCR,CD3 ||
+|TH1|IFN-γ, IL-2, TNF-α||
+|TH2|	IL-4, IL-5, IL-6, IL-13||
+|TH17|	IL-17A, IL-17F, IL-21, IL-22, IL-26||
+|TH9|	IL-9 in high amounts, IL-10||
+|TH22|	IL-13, IL-22, TNF-α||
+|Tfh|	IL-6, IL-10, IL-12, IL-21||
+
+
+
 ## https://www.immunology.org/public-information/bitesized-immunology
 Todo: make tables from this site
 | name | feature | description |
