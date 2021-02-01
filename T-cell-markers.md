@@ -3,8 +3,8 @@ https://onlinelibrary.wiley.com/doi/full/10.1002/eji.201343751
 | name | genes | description |
 | -|-|-|
 | TN | CD28,CD27,CD127,CD132,CD38,ITGAL(CD11A),CXCR4, CD130 | naive |
-| TSCM | CD28,CD27,IL2RB(CD122),CD132,ITGAL,CD58,CD99,CD62L,CCR4,CD130|stem cell memory|
-| TCM | CD28,CD27,CD127,PD1,IL2RB(CD122),CD132,ITGAL,CD58,CD99,CD62L,CCR4,CCR5,CCR6,CCR9,CCR10,CXCR3,CXCR4,CLA,IL18R1| central memory |
+| TSCM | CD28,CD27,IL2RB(CD122),CD132,ITGAL,CD58,CD99,SELL(CD62L),CCR4,CD130|stem cell memory|
+| TCM | CD28,CD27,CD127,PD1,IL2RB(CD122),CD132,ITGAL,CD58,CD99,SELL(CD62L),CCR4,CCR5,CCR6,CCR9,CCR10,CXCR3,CXCR4,CLA,IL18R1| central memory |
 | TTM | CD28,CD27,CD127,PD1,IL2RB(CD122),CD132,KLRG1,ITGAL,CD58,CD99,CCR4,CCR5,CCR6,CCR9,CXCR3,CCR4,GZMA,GZMB,PRF1,KLRB1(CD161),IL18RA|traditional memory|
 | TEM | PD1,IL2RB(CD122),CD132,KLRG1,HLA-DR,ITGAL,CD58,CD99,CD103,CCR4,CCR5,CCR6,CCR9,CCR10,CXCR3,CXCR4,CLA,GZMA,GZMB,PRF1,CD57,KLRB1(CD161),IL18R1,KIT|effector memory|
 | TTE|PD1,IL2RB(CD122),CD132,KLRG1,HLA-DR,ITGAL,CD58,CD99,CCR5,CXCR3,CXCR4,GZMA,GZMB,PRF1,CD57,KLRB1(CD161),IL18R1,KIT |terminal effector |
@@ -40,7 +40,7 @@ Todo: summarize [supplementary table 1]( https://static-content.springer.com/esm
 | cell_type | feature | description |
 | :- | :- | :- |
 | Tem | CX3CR1, CD127, TBET, BLIMP1, ID2, STAT4 | handling infections arising within peripheral organs due to their cytotoxicity and ability to localize tissues, CD127, IL-7 alpha chain, |
-| Tcm | CCR7, CD62L, CD27, CD127, EMOES, TCF1, BCL6, STAT3, ID3 | handle systemic infections within secondary lymphoid organs, CD27, costimulator  |
+| Tcm | CCR7, SELL(CD62L), CD27, CD127, EMOES, TCF1, BCL6, STAT3, ID3 | handle systemic infections within secondary lymphoid organs, CD27, costimulator  |
 | Temra | CD45RA | terminal |
 | Trm | CD69, CD103, CD49A, CXCR3, CD127, HOBIT, BLIMP1 | CD103 and CD49A aid tissue entry, and CD69 promotes tissue retention, Ag-encounters diversifies against re-infection  |
 | Tpm | CD127, CX3CR1, CD27 | |
