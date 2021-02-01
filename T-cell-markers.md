@@ -6,8 +6,9 @@ Todo: make tables from this site
 |Tgd | IFNG,TNF,IL17A | Gamma/Delta T cell, [link](https://www.immunology.org/public-information/bitesized-immunology/cells/helper-and-cytotoxic-t-cells)|
 |Th1 |TBET,STAT4 | protection intracellular, autoimmunity [link](https://www.immunology.org/public-information/bitesized-immunology/cells/cd4-t-cells) |
 |Th2 |IL4,IL5,IL13,GATA3,STAT6 | protection extracellular, allergy, Asthuma, [link](https://www.immunology.org/public-information/bitesized-immunology/cells/cd4-t-cells) |
-|Th17 |IL17A | protection extracellular, autoimmunity [link](https://www.immunology.org/public-information/bitesized-immunology/cells/cd4-t-cells) |
-|Tfh | CD40, CD40L, IL21,BCL6,CXCR5,PD1,ICOS| follicular helper ells,formation of germinal center [link](https://www.immunology.org/public-information/bitesized-immunology/cells/t-follicular-helper-cells) |
+|Th17 |IL17A,IL23A | protection extracellular, autoimmunity [link](https://www.immunology.org/public-information/bitesized-immunology/cells/cd4-t-cells) |
+|Tfh | CD40,CD40L,IL21,BCL6,CXCR5,PD1,ICOS| follicular helper ells,formation of germinal center [link](https://www.immunology.org/public-information/bitesized-immunology/cells/t-follicular-helper-cells) |
+|iNKT|Va24-Ja18 TCRa | Th1 like cytolytic, invariant NKT [link](https://www.immunology.org/public-information/bitesized-immunology/cells/cd4-t-cells) |
 
 ## https://onlinelibrary.wiley.com/doi/full/10.1002/eji.201343751
 
