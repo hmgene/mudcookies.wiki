@@ -1,0 +1,1 @@
+ CD4+CD69+CD103+ TRM cells, TRM-cell-associated transcription factors Hobit and Blimp-1 https://www.nature.com/articles/s41590-018-0298-5
