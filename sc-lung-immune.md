@@ -5,3 +5,15 @@ https://www.nature.com/articles/s41577-020-00477-9?fbclid=IwAR3DXHzpHRyE_avs0PvV
  the dissociation protocol affects the transcriptome of SCs https://www.nature.com/articles/nmeth.4437
 
 Robust characterization of a single-cell cohort in healthy airways establishes a valuable resource for future investigations. Secretory cells in the nasal epithelium are enriched in gene sets associated with cell motility, differentiation and sensory perception pathways, whereas in the bronchial tree, they are enriched in genes related to innate immunity and wound healing response pathways. Cells co-expressing gene markers of ciliated cells, including FOXJ1, and goblet cell genes such as MUC5AC, were termed ‘mucous ciliated cells’ and are postulated to represent a novel transitionary cell state driven by IL-4/IL-13 signalling in asthma. https://pubmed.ncbi.nlm.nih.gov/32726565/
+
+Furthermore, leveraging the relative abundance of unspliced and spliced mRNA per gene, it is possible to estimate the rate of gene expression change, termed ‘RNA velocity’, and to predict future cell states
+https://www.nature.com/articles/s41586-018-0414-6
+https://www.nature.com/articles/s41587-020-0591-3
+
+ionocytes 
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6295155/
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6108322/
+
+two states specific to injury response.  State1: Krt5+ basal cells in cycle and co-expressing additional cytokeratins including Krt14, Krt8, and Krt4/13, which were largely non-overlapping in homeostasis. The second injury-specific state, which appeared 2 and 3 dpi, included cells transiting directly from basal to ciliated
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6108322/
+
