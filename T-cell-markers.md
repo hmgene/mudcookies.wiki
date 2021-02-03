@@ -1,3 +1,8 @@
+## Alias
+|gene_symbol | alias |
+|-|-|
+|ITGAE| CD103 |
+
 ## Pan T-cell from PBMC
 ref: https://www.miltenyibiotec.com/US-en/resources/macs-handbook/human-cells-and-organs/human-cell-types/pan-t-cells-human.html
 | name | feature | description |
