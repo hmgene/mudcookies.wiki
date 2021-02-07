@@ -4,6 +4,7 @@ We will place literatures and education materials
 
 | keyword | description | links |
 | :-- | :- | :-: |
+| sc-basic | nice perspective review | https://www.nature.com/articles/s41592-019-0698-y |
 | sc-clustering | metacell algorithm | [PMC6790056](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6790056/)| 
 | single-cell technologies, immunotherapy | Applying high-dimensional single-cell technologies to the analysis of cancer immunotherapy | [PMID: 33277626](https://pubmed.ncbi.nlm.nih.gov/33277626/) |
 | T-cell definition | reviewed T-cell markers | [PMID: 30515169](https://pubmed.ncbi.nlm.nih.gov/30515169/)  | 
