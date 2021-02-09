@@ -1,9 +1,9 @@
-## Plan
-Kim&KimLab@CCF : Lead Clinical  and support data
-ParkLab@CNU : Lead Bioinformatics and support man power
-feel free to update this site, and make a project wiki page
-pj-XXXX where you will summarize and collect information.
-collaborators:
+## Introduction
+We are conducting collaborative international projects: Kim&KimLab@CCF group leads Clinical topics supporting all the materials related. 
+ParkLab@CNU leads Bioinformatics and support human power. All feel free to update this site, and make each project wiki page
+with a prefix pj-XXXX where you will summarize and collect information.
+
+Team members:
 ojooseong, owljn-sy, hmgene, chungoo.park (github id required), Jihye (github id required)  
 
 ## Candidate Projects
