@@ -1,0 +1,2 @@
+AI is not a turing machine where incompleteness exists.
+https://www.youtube.com/watch?fbclid=IwAR2i7vxHOTGlk06J7u1SVKGoa7ge0HrurJ2byyZyphbkcCBOiDh97j5tnLA&v=3SUKVLrdcQA&feature=youtu.be&ab_channel=5%EB%B6%84%EB%9A%9D%EB%94%B1%EC%B2%A0%ED%95%99
