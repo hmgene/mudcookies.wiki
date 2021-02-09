@@ -9,3 +9,5 @@
 
 [31740819]: https://pubmed.ncbi.nlm.nih.gov/31740819/
 [31948481]: https://pubmed.ncbi.nlm.nih.gov/31948481/
+[integrate-with-harmony.sh]: https://github.com/hmgene/mudcookies/blob/main/src/integrate-with-harmony.sh
+[merge-cellranger.sh]: https://github.com/hmgene/mudcookies/blob/main/src/merge-cellranger.sh
