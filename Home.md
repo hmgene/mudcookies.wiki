@@ -1,3 +1,10 @@
+
+## Batch correction 
+
+[single-cell batch benchmark](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1850-9)
+[Harmony](https://www.nature.com/articles/s41592-019-0619-0)
+
+
 We will place literatures and education materials
 
 ## Literatures
