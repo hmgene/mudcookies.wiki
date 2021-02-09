@@ -24,7 +24,7 @@
 | | | |
 todo
 
-[31604482]: (https://pubmed.ncbi.nlm.nih.gov/31604482/)
+[31604482]: https://pubmed.ncbi.nlm.nih.gov/31604482/
 [PMC7253294]: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7253294/
 
 ## Pan T-cell from PBMC
