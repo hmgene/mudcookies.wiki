@@ -16,7 +16,7 @@ correct technical, experimental biases.
 - contributors: ojooseong
 - references: Harmony [31740819], benchmarking [31948481], [sc-batch-correction](../wiki/sc-batch-correction)
 
-## knowledge-base cell identification
+### knowledge-base cell identification
 top-down cell identification (owljn-sy): celltyping better with knowledge 
 - contributors: owljn-sy
 - references:  
