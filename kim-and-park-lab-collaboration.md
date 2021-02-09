@@ -10,8 +10,17 @@ ojooseong, owljn-sy, hmgene, chungoo.park (github id required), Jihye (github id
 ### 5' single-cell microbiome-host pipeline 
 contributors: (chungoo.park, hmgene) 
 references: [5048938]( https://academic.oup.com/bioinformatics/article/34/24/4287/5048938 )
-- bottom-up cell identification (ojooseong): 
-### celltyping better with batch-correction [sc-batch-correction](../wiki/sc-batch-correction)
+
+### celltyping better with batch-correction 
+Bottom-up cell identification approach considering a better batch correction, which 
+correct technical, experimental biases. 
 contributors: ojooseong
+references: Harmony [31740819], benchmarking [31948481], [sc-batch-correction](../wiki/sc-batch-correction)
+
+## 
 references: resd 
 - top-down cell identification (owljn-sy): celltyping better with knowledge 
+
+
+[31740819]: https://pubmed.ncbi.nlm.nih.gov/31740819/
+[31948481]: https://pubmed.ncbi.nlm.nih.gov/31948481/
