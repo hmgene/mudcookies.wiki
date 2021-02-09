@@ -10,6 +10,7 @@
 ## Update source
 - raise an issue if any
 - update the source [src](https://github.com/hmgene/mudcookies/blob/main/src/integrate-with-harmony.sh) using branching and pulling request
-[31948481]
+this [31948481]
 
-[31948481](https://pubmed.ncbi.nlm.nih.gov/31948481/)
+
+[31948481]: https://pubmed.ncbi.nlm.nih.gov/31948481/
