@@ -4,6 +4,29 @@
 |ITGAE| CD103 |
 |IL2RA| CD25 |
 
+## melanoma
+
+"CD8 T cells previously defined as exhausted, are in fact a highly proliferating, clonal and dynamically differentiating cell population within the human tumor microenvironment"[PMC7253294]. They used MetaCell algorithm, K-nn graph partitioning, which produces more homogeneous and disjoint groups [31604482].
+
+| name | feature | description |
+|-|-|-|
+| dysfunctional T cells | PD-1,TIM-3,LAG3, ETV1,AKAP5 CSF-1,ZBED2 | proliferative capacity is initial buildup, whereas more advanced dysfunctional cells lost this proliferative signature |
+| global immune cells | CD45, CD3 | |
+| NK cells | KLRD1 | |
+| dentritic cells | CD1C | |
+| macrophages | C1Q | |
+| monocytes | VCAN | |
+| B cells | CD19 | |
+| CD8 effector T cells | GZMK | |
+| cytotoxic T cells | GZMH | |
+| regulatory CD4 T cells | FOXP3 | |
+| follicular helper T cells | CXCL13 | |
+| | | |
+todo
+
+[31604482](https://pubmed.ncbi.nlm.nih.gov/31604482/)
+[PMC7253294] : https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7253294/
+
 ## Pan T-cell from PBMC
 ref: https://www.miltenyibiotec.com/US-en/resources/macs-handbook/human-cells-and-organs/human-cell-types/pan-t-cells-human.html
 | name | feature | description |
