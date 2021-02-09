@@ -6,7 +6,7 @@ with a prefix pj-XXXX (no worries we can change it later) where you will summari
 ojooseong, owljn-sy, hmgene, chungoo.park (github id required), Jihye (github id required)  
 
 Your idea is the value. Automation and software suits are already available somewhere, (e.g. 
-[BioTuring](https://blog.bioturing.com/)), but this also means that your contribution in a significant problem will
+[BioTuring](https://blog.bioturing.com/)), but this also means that well-planned contributions in significant problems will
 get more credit in the real market soon.  
 
 
