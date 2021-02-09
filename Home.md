@@ -3,8 +3,7 @@ All sources of information such as quotes or borrowed ideas must be acknowledged
 Quote sentences and link the Pubmed URLs. 
 
 ## Batch correction 
-"Harmony, LIGER, and Seurat 3 are the recommended methods for batch integration. Due to its significantly shorter runtime, Harmony is recommended as the first method to try, with the other methods as viable alternatives" [31948481](https://pubmed.ncbi.nlm.nih.gov/31948481/)
-"Harmony enables the integration of ~106 cells on a personal computer."[31740819](https://pubmed.ncbi.nlm.nih.gov/31740819/)
+"Harmony, LIGER, and Seurat 3 are the recommended methods for batch integration. Due to its significantly shorter runtime, Harmony is recommended as the first method to try, with the other methods as viable alternatives" [31948481](https://pubmed.ncbi.nlm.nih.gov/31948481/). Objective maximizes diversity. "Harmony enables the integration of ~106 cells on a personal computer."[31740819](https://pubmed.ncbi.nlm.nih.gov/31740819/)
 
 
 [Harmony](https://www.nature.com/articles/s41592-019-0619-0)
