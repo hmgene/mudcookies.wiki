@@ -24,8 +24,8 @@
 | | | |
 todo
 
-[31604482](https://pubmed.ncbi.nlm.nih.gov/31604482/)
-[PMC7253294] : https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7253294/
+[31604482]: (https://pubmed.ncbi.nlm.nih.gov/31604482/)
+[PMC7253294]: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7253294/
 
 ## Pan T-cell from PBMC
 ref: https://www.miltenyibiotec.com/US-en/resources/macs-handbook/human-cells-and-organs/human-cell-types/pan-t-cells-human.html
