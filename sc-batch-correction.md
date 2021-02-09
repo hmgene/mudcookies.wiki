@@ -4,7 +4,7 @@
 
 ## Missions 
 1. I recommend to read Harmony paper to understand how maximization of diversity resolve batch problem.
-1. Run it with [src](https://github.com/hmgene/mudcookies/blob/main/src/integrate-with-harmony.sh) on your own data.
+1. Run it with [merge-cellranger.sh] for merging cellranger files and [integrate-with-harmony.sh] for integration on your own data.
 1. Find the tuning parameter to adjust between null correction and over-correction.
 
 [31740819]: https://pubmed.ncbi.nlm.nih.gov/31740819/
