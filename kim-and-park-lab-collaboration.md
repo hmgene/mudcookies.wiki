@@ -21,7 +21,7 @@ correct technical, experimental biases.
 Top-down cell identification utilizes human knowledge obtained from literature mining. 
 - issues: cell type markers have categorical hierarchy among them, ordering and selective application changes the results.  
 - contributors: owljn-sy
-- references:  
+- references: read some topics (../wiki/cell-marker-macrophage), (../wiki/MDSC) .. etc  
 
 
 [31740819]: https://pubmed.ncbi.nlm.nih.gov/31740819/
