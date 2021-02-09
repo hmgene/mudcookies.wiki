@@ -1,5 +1,5 @@
 ## Introduction
-We are conducting collaborative international projects: Kim&KimLab@CCF group leads Clinical topics supporting all the materials related. 
+We are conducting collaborative international projects: Kim&KimLab@CCF group leads Clinical topics supporting all the literature and data materials related.
 ParkLab@CNU leads Bioinformatics and support human power. All feel free to update this site, and make each project wiki page
 with a prefix pj-XXXX where you will summarize and collect information.
 
