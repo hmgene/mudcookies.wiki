@@ -28,6 +28,9 @@ correct technical, experimental biases.
 
 ### knowledge-base cell identification
 Top-down cell identification utilizes human knowledge obtained from literature mining. 
+Can you identify cell types and states by their marker genes?
+[비트겐슈타인논리철학논고](https://www.youtube.com/watch?v=wNyv84wu_xM&ab_channel=5%EB%B6%84%EB%9A%9D%EB%94%B1%EC%B2%A0%ED%95%99)
+
 - issues: cell type markers have categorical hierarchy among them, ordering and selective application changes the results.  
 - contributors: owljn-sy
 - references: read some topics ([cell-marker-macrophage](../wiki/cell-marker-macrophage), [MDSC](../wiki/MDSC) .. etc  
