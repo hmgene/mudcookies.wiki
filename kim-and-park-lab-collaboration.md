@@ -12,8 +12,12 @@ get more credit in the real market soon.
 
 ## Candidate Projects
 ### 5' single-cell microbiome-host pipeline 
+Shown in GATK PathSeq tool there is a small population of non-human, microbiome reads not aligned to human or host. 
+When it is especially 5' seq there is possibility the reads come from non-human organisms. If we tweak the GATK PathSeq
+we might be able to run it on sc-RNA data. There is high demands from pathologists working on cancer patient samples.
+ 
 - contributors: (chungoo.park, hmgene) 
-- references: [5048938]( https://academic.oup.com/bioinformatics/article/34/24/4287/5048938 )
+- references: GATK PathSeq [5048938]( https://academic.oup.com/bioinformatics/article/34/24/4287/5048938 )
 
 ### data-driven cell identification  
 Bottom-up cell identification approaches consider a better batch correction, which 
