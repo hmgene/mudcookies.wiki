@@ -10,7 +10,7 @@ Quote sentences and link the Pubmed URLs.
 ```
 
 ## Literatures
-
+hmgene will reallocate the following literatures to where it should be soon.
 | keyword | description | links |
 | :-- | :- | :-: |
 | sc-basic | nice perspective review | https://www.nature.com/articles/s41592-019-0698-y |
