@@ -17,7 +17,7 @@ When it is especially 5' seq there is possibility the reads come from non-human 
 we might be able to run it on sc-RNA data. There is high demands from pathologists working on cancer patient samples.
  
 - contributors: (chungoo.park, hmgene) 
-- references: bench mark, Braken is the winner [31398336] GATK PathSeq [5048938
+- references: bench mark, Braken is the winner [31398336], and slow GATK PathSeq [5048938]
 
 ### data-driven cell identification  
 Bottom-up cell identification approaches consider a better batch correction, which 
