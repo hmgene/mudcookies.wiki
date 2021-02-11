@@ -1,5 +1,5 @@
 ## Introduction
-There are some tools for the identification of single-cell level polyadenylation change. Sierra uses splice-aware peaks based on gene annotation [32641141]
+There are some tools for the identification of single-cell level polyadenylation change. Sierra uses splice-aware peaks trusting gene annotations [32641141]
 
 ## Method
 
