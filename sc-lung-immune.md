@@ -1,4 +1,4 @@
-Basal cell play multiple roles including innate response and repair [26424520]
+"airway BCs, in addition to their known role as stem/progenitor cells, can serve a unique source of host defense factors." [26424520]
 
 
 
