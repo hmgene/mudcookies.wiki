@@ -1,4 +1,4 @@
-"airway BCs, in addition to their known role as stem/progenitor cells, can serve a unique source of host defense factors." [26424520]
+"airway BCs, in addition to their known role as stem/progenitor cells, can serve a unique source of host defense factors. Once the tight junction barrier is disrupted, a number of viruses can access BCs, including the rhinovirus, which binds intercellular adhesion molecule (ICAM)-1 on proliferating KRT14-expressing BCs [10]. the epidermal growth factor receptor (EGFR), which is highly expressed in airway BCs [18], and is known to mediate tissue repair and inflammatory cytokine production in the airway epithelium induced by microbial patterns and cigarette smoke [15, 19, 20], and promote pathologic programming of airway BCs in response to smoking [21]." [26424520]
 
 
 
