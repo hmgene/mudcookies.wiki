@@ -1,5 +1,5 @@
 Basal cell play multiple roles including innate response and repair [26424520] 
-[26424520] : https://pubmed.ncbi.nlm.nih.gov/26424520/ 
+
 
 
 Single-cell transcriptomic profiling has been conducted using 44 metastatic lung adenocarcinoma patients. Stratified clustering of immune, stromal, epithelial empowered the scRNA analysis [3238277](https://pubmed.ncbi.nlm.nih.gov/32385277/) 
@@ -24,3 +24,4 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6108322/
 two states specific to injury response.  State1: Krt5+ basal cells in cycle and co-expressing additional cytokeratins including Krt14, Krt8, and Krt4/13, which were largely non-overlapping in homeostasis. The second injury-specific state, which appeared 2 and 3 dpi, included cells transiting directly from basal to ciliated
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6108322/
 
+[26424520] : https://pubmed.ncbi.nlm.nih.gov/26424520/ 
