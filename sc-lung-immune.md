@@ -1,3 +1,7 @@
+Basal cell play multiple roles including innate response and repair [26424520] 
+[26424520]: https://pubmed.ncbi.nlm.nih.gov/26424520/ 
+
+
 Single-cell transcriptomic profiling has been conducted using 44 metastatic lung adenocarcinoma patients. Stratified clustering of immune, stromal, epithelial empowered the scRNA analysis [3238277](https://pubmed.ncbi.nlm.nih.gov/32385277/) 
 
 the airway epithelium is an immunologically active barrier surface that senses changes in the airway environment and interacts with resident and recruited immune cells. epithelial interactions with the local neuronal and immune systems
