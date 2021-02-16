@@ -1,0 +1,4 @@
+|**cell_type**|**markers**|**PMID**|**Ref**|**Notes**|
+|all 3 layers|KRT7,KRT8,KRT18,KRT19|
+|basal|KRT5,KRT13,KRT17|-|-|-|
+|intermediate|KRT13|
