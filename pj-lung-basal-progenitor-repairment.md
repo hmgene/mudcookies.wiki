@@ -1,3 +1,7 @@
+"We confirmed that NOTCH2 maintains undifferentiated basal cells and restricts basal-to-ciliated differentiation. SPB cells also show enrichment of transcripts involved in O-glycan biosynthesis"
+https://pubmed.ncbi.nlm.nih.gov/32692579/
+
+
 immune-related gene pairs signature https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7878883/
 pyClone vi clonal structure https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-020-03919-2
 
@@ -28,3 +32,4 @@ two states specific to injury response.  State1: Krt5+ basal cells in cycle and 
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6108322/
 
 [26424520]: https://pubmed.ncbi.nlm.nih.gov/26424520/ 
+
