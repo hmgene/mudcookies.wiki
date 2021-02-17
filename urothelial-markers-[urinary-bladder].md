@@ -6,6 +6,7 @@
 [Rat urothelium - replace by human tissue reference]
 
 |**cell_type**|**markers**|
+|-------------|---------------------|
 |all 3 layers|KRT7,KRT8,KRT18,KRT19|
 |basal|KRT13, KRT17, EGFR, KRT5|
 |intermediate|KRT13, KRT17, EGFR|
