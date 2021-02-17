@@ -1,7 +1,7 @@
 
 **Ref1:** [link](https://pubmed.ncbi.nlm.nih.gov/12607602)
 
-*PMID:* 12607602
+**PMID:** 12607602
 
 [Rat urothelium - replace by human tissue reference]
 
