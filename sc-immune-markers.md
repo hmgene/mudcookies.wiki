@@ -4,6 +4,9 @@
 |ITGAE| CD103 |
 |IL2RA| CD25 |
 
+## T-cell exhaustion
+https://www.nature.com/articles/s41577-019-0221-9
+
 ## melanoma
 
 "CD8 T cells previously defined as exhausted, are in fact a highly proliferating, clonal and dynamically differentiating cell population within the human tumor microenvironment"[PMC7253294]. They used MetaCell algorithm, K-nn graph partitioning, which produces more homogeneous and disjoint groups [31604482].
