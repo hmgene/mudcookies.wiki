@@ -1,8 +1,8 @@
-## Usage of Wiki
+## A nice introduction
 We use this wiki to collect useful, frequent information supporting significance and novelty of the projects.
-Who creates a page is responsible for updating contents in that category.
-All sources of information such as quotes or borrowed ideas must be acknowledged in your work.
-Quote sentences and link the Pubmed URLs. 
+Any contributors can create a page and responsible for updating contents in that category.
+Please, use quotes and references when you write something. 
+This is an example 
 
 **Example**
 ``` 
