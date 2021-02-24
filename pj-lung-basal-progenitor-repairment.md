@@ -1,3 +1,5 @@
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6147150/
+
 "ERs could regulate cell behaviors including cell proliferation, apoptosis, invasion and migration; ERs also regulated the expression or activation of key members in membrane receptor signaling pathways such as epidermal growth factor receptor (EGFR), Notch1 and Glycogen synthase kinase-3β/β-Catenin (GSK3β/β-Catenin) pathways."
 https://pubmed.ncbi.nlm.nih.gov/31511014/
 
