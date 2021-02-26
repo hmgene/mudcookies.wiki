@@ -1,6 +1,7 @@
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6147150/
 
 BTG1/2 secure T-cell quiescence https://science.sciencemag.org/content/367/6483/1255?fbclid=IwAR2Ab1NtjjxjSwXsLa0A0CZCbfo7zveJt9c38RcqA4Minopxly6o7-HEQ_Q
+[pdf](https://drive.google.com/file/d/1mk08Ro8H7OZgsCILFW9g2z1Rgacwq4qE/view?usp=sharing)
   
 stem-cell model is not applicable to this project 
 https://pubmed.ncbi.nlm.nih.gov/26004780/
