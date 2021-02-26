@@ -1,4 +1,8 @@
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6147150/
+
+stem-cell model is not applicable to this project 
+https://pubmed.ncbi.nlm.nih.gov/26004780/
+
 senescence vs apoptosis: https://www.sciencedirect.com/science/article/pii/S0047637416300409?casa_token=3P_yaf1b7uMAAAAA:RCREB5fXATAT00hiMqEZT0FXEAiY4S3Vc7uUNS0P5YM7NPnRXHbJdMq52qa2P8Ees5kogldvQx8
 
 "ERs could regulate cell behaviors including cell proliferation, apoptosis, invasion and migration; ERs also regulated the expression or activation of key members in membrane receptor signaling pathways such as epidermal growth factor receptor (EGFR), Notch1 and Glycogen synthase kinase-3β/β-Catenin (GSK3β/β-Catenin) pathways."
