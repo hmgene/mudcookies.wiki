@@ -1,5 +1,6 @@
-## A nice introduction
-We use this wiki to collect useful, frequent information supporting significance and novelty of the projects.
+## A kind introduction to usage
+Thank you for using this wiki to collect and share your ideas. 
+Project pages can start with pj-, other page can be named by the key words.
 Any contributors can create a page and responsible for updating contents in that category.
 Please, use quotes and references when you write something. 
 This is an example 
