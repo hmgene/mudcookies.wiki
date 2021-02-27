@@ -5,6 +5,9 @@ BTG1/2 secure T-cell quiescence https://science.sciencemag.org/content/367/6483/
 
 "BTG2 binds to the poly(A)‐binding protein PABPC1 to stimulate CAF1 deadenylase activity, thus directly controlling poly(A) tail length (Stupfler, Birck, Seraphin, & Mauxion, 2016). BTG1 and BTG2 are both negative regulators of the cell cycle, and in some cell types, their overexpression can lead to cell death. Next to this, BTG1 and BTG2 expression are required for the differentiation of neuronal cells, the proliferation of myoblasts, development of vertebral patterning, and maintenance of hematopoietic progenitor cells. "
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6587536/
+
+" the methylation and integrated prognostic signatures based on BTG2 are stable and reliable biomarkers for early-stage NSCLC"
+https://pubmed.ncbi.nlm.nih.gov/29656435/
   
 stem-cell model is not applicable to this project 
 https://pubmed.ncbi.nlm.nih.gov/26004780/
