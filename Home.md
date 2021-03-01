@@ -1,4 +1,4 @@
-## A kind introduction to usage
+## A nice introduction to usage
 Thank you for using this wiki to collect and share your ideas. 
 Project pages can start with pj-, other page can be named by the key words.
 Any contributors can create a page and responsible for updating contents in that category.
