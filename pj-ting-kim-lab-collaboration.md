@@ -21,6 +21,7 @@ over 3000 BC samples, we identify a role for inflammatory cancer-associated fibr
 
 ## Candidate projects
 - project google drive https://drive.google.com/drive/folders/1Pc_9lS8O6smXJki-4tsJRwlKFc6ZX6o-?ths=true
+- 2019shurbi shared: https://drive.google.com/drive/folders/17abcYvuIBcvzak-qE7hxpYIjoxRVTnGA?usp=sharing
 
 
 ### 5' single-cell microbiome-host pipeline 
