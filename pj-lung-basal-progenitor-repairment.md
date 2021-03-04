@@ -1,5 +1,7 @@
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6147150/
 
+HLA-A,B and B2M are enriched in immune-escaping cells https://bmcmedgenomics.biomedcentral.com/articles/10.1186/s12920-019-0544-1
+
 all done in one person https://www.cell.com/cell-stem-cell/fulltext/S1934-5909(21)00055-2?dgcid=raven_jbs_aip_email
 
 BTG1/2 secure T-cell quiescence https://science.sciencemag.org/content/367/6483/1255?fbclid=IwAR2Ab1NtjjxjSwXsLa0A0CZCbfo7zveJt9c38RcqA4Minopxly6o7-HEQ_Q
