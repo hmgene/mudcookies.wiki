@@ -1,3 +1,6 @@
+## mouse genomic analysis pipelines
+https://github.com/roland-rad-lab/MoCaSeq/blob/master/MoCaSeq.sh
+
 ## single-cell gene regulatory network
 [Scribe](https://github.com/aristoteleo/Scribe-py) 
 https://www.sciencedirect.com/science/article/abs/pii/S2405471220300363
