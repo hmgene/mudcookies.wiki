@@ -1,3 +1,6 @@
+## linux commands
+mount_smbfs //smb-isi1.lerner.ccf.org/chant2lab ~/chan2lab/
+
 ## mouse genomic analysis pipelines
 https://github.com/roland-rad-lab/MoCaSeq/blob/master/MoCaSeq.sh
 
