@@ -18,6 +18,7 @@ senescence vs apoptosis: https://www.sciencedirect.com/science/article/pii/S0047
 
 "ERs could regulate cell behaviors including cell proliferation, apoptosis, invasion and migration; ERs also regulated the expression or activation of key members in membrane receptor signaling pathways such as epidermal growth factor receptor (EGFR), Notch1 and Glycogen synthase kinase-3β/β-Catenin (GSK3β/β-Catenin) pathways."
 https://pubmed.ncbi.nlm.nih.gov/31511014/
+"Interestingly, ER-β is the predominate ER expressed in normal and malignant lung tissue, whereas inflammatory cells that infiltrate the lung are known to express both ER-α and ER-β." https://pubmed.ncbi.nlm.nih.gov/24398390/
 
 "We confirmed that NOTCH2 maintains undifferentiated basal cells and restricts basal-to-ciliated differentiation. SPB cells also show enrichment of transcripts involved in O-glycan biosynthesis"
 https://pubmed.ncbi.nlm.nih.gov/32692579/
