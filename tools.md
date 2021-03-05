@@ -1,3 +1,6 @@
+## sc tech.
+https://www.nanostring.com/products/geomx-digital-spatial-profiler/geomx-dsp-overview/
+
 ## linux commands
 mount_smbfs //smb-isi1.lerner.ccf.org/chant2lab ~/chan2lab/
 
