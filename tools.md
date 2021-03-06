@@ -1,3 +1,6 @@
+## github action
+nice tutorial: https://www.youtube.com/watch?v=R8_veQiYBjI&ab_channel=TechWorldwithNana
+
 ## sc tech.
 https://www.nanostring.com/products/geomx-digital-spatial-profiler/geomx-dsp-overview/
 
