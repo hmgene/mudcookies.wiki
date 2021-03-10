@@ -1,4 +1,4 @@
-https://pubmed.ncbi.nlm.nih.gov/29017060/
+"Loss or down-regulation of CD19 on malignant B cells may occur via different mechanisms including splicing, missense mutation or lineage switch" https://pubmed.ncbi.nlm.nih.gov/29017060/
 
 CD34+CD38− leukemic stem cell https://www.nature.com/articles/s41375-018-0326-3
 
