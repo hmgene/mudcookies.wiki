@@ -17,3 +17,14 @@ link: https://satijalab.org/scgd20/
 * Cross-species alignment (Krienen et al, 2019, bioRxiv)
 * cellular interactions by CellPhoneDB : Ligand-receptor, Secreted and cell surface (Vento-Tormo Nature 2018)
 * NicheNet: signal transduction and gene regulatory networks (Browaeyes et al, Nature Methods 2019)
+## Defining cellular identity based on multiple modalities
+https://www.nature.com/articles/s41592-018-0229-2
+
+## Analyzing single-cell ATAC-seq datasets
+* common vs. unique tasks in scRNA-seq and scATAC-seq: peak calling and peak alignment to genes
+* LSI (Latent Semantic Indexing) finds inverse document frequency(IDF) and local term frequency(TF) from rows and columns respectively for finding informative words  
+* LDA (latent dirichelet allocation) for topic modeling factorize the problem into region-topic and topic-cell problems. 
+* Jaccard similarity using binary data is fast but sensitive to sequencing depth.
+* Benchmarking study (Chen et al, Genome Biol 2019)
+
+
