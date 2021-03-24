@@ -15,3 +15,5 @@ link: https://satijalab.org/scgd20/
 * Reduce technical variation -> SCTransform
 * Increase sensitivity -> SMART-seq3 (Hagemann-Jensen et al., bioRxiv 2019) : check out T-cell population profiles
 * Cross-species alignment (Krienen et al, 2019, bioRxiv)
+* cellular interactions by CellPhoneDB : Ligand-receptor, Secreted and cell surface (Vento-Tormo Nature 2018)
+* NicheNet: signal transduction and gene regulatory networks (Browaeyes et al, Nature Methods 2019)
