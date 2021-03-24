@@ -1,7 +1,7 @@
-#쫄지마!
+# 쫄지마!
 한글로 써도 됩니다. 영어 한글 같이 있으면 한국 생명정보학에 기여하는 겁니다. 번역따윈 구글이 도울뿐 .. 
 
-#2021
+# 2021
 * workshop location:
 > * https://satijalab.org/scgd21/?fbclid=IwAR0B-zQPcyBL7WNqKcOnjrwu4uWEH1ea4eMWTJZpSHaAghh230s7QAkj_LM
 * todo:
