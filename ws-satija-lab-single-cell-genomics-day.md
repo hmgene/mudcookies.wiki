@@ -7,6 +7,9 @@
 
 
 # 2020
+link: https://satijalab.org/scgd20/
+## Single-cell genomics: Recent advances and future directions
+Rahul Satija New York Genome Center (NYGC) and New York University (NYU)
 * Droplet scRNA-seq is not zero-inflated, but negative binomial; UMIs are key to this insight and dropouts are not needed (Svensson et al, Nat.Biot 2019).
 * GLM-PCA (Townes et al, Genome Biology 2019)
 * Reduce technical variation -> SCTransform
