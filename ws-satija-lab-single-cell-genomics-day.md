@@ -14,3 +14,4 @@ link: https://satijalab.org/scgd20/
 * GLM-PCA (Townes et al, Genome Biology 2019)
 * Reduce technical variation -> SCTransform
 * Increase sensitivity -> SMART-seq3 (Hagemann-Jensen et al., bioRxiv 2019) : check out T-cell population profiles
+* Cross-species alignment (Krienen et al, 2019, bioRxiv)
