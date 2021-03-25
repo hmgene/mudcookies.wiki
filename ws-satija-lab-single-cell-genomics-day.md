@@ -32,6 +32,7 @@ https://www.nature.com/articles/s41592-018-0229-2
 * Benchmarking study (Chen et al, Genome Biol 2019)
 
 ## Analyzing spatially-resolved transcriptomic datasets
-
-
+| general analysis | Spatial-specific tasks |
+| :- | :- |
+| Normalization, Feature Identification, Integration, Reduction, Clustering, Differentiation | Spatial pattern of genes, deconvolution of space to cell types, Spatial interaction |
 
