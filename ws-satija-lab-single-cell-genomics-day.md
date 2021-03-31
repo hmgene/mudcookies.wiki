@@ -8,7 +8,8 @@
 > * summarize the contents and implement scripts in the src directory
 * contribution and participation:
 > * use https://www.facebook.com/groups/koreanbioinformatics for Q/A
-## reference review
+## regenerative single-cell models 
+scVI model implements cell-specific gene expression using ZINB distributions  
 https://www.nature.com/articles/s41592-018-0229-2
 
 # 2020 
