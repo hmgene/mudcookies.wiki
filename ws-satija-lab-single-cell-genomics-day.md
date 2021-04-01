@@ -11,6 +11,9 @@
 ## regenerative single-cell models 
 scVI model implements cell-specific gene expression using ZINB distributions  
 https://www.nature.com/articles/s41592-018-0229-2
+## cell topology matters
+https://marionilab.github.io/miloR/articles/milo_gastrulation.html
+
 
 # 2020 
 link: https://satijalab.org/scgd20/
