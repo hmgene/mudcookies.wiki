@@ -1,3 +1,7 @@
+
+stem-cell selfrenewal model
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3537149/
+
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6147150/
 
 HLA-A,B and B2M are enriched in immune-escaping cells https://bmcmedgenomics.biomedcentral.com/articles/10.1186/s12920-019-0544-1
