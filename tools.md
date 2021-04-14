@@ -1,3 +1,7 @@
+## multimodal analysis
+### MOFA+ 
+https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-02015-1
+
 ## single cell solution
 http://www.abiosciences.com/solutions/
 
