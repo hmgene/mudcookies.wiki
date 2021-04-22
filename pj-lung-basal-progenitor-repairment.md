@@ -1,3 +1,5 @@
+"a functional deficiency in c-Jun mediates dysfunction in exhausted human T cells, and that engineering CAR T cells to overexpress c-Jun renders them resistant to exhaustion, thereby addressing a major barrier to progress for this emerging class of therapeutic agents"
+https://pubmed.ncbi.nlm.nih.gov/31802004
 
 stem-cell selfrenewal model
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3537149/
