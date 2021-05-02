@@ -1,6 +1,10 @@
 review : Many studies focus on signals mediating cellular differentiation, interactions of cell types within tissues and organs, and immune responses (Fig. 1b; Table 1; see Supplementary Table 1 for more details). Here, we review these studies and illustrate the types of insights gained from analysing CCC.
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7649713/
 
+ICELLNET, Expert-curated database of ligand–receptor interactions
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7889941/
+https://github.com/soumelis-lab/ICELLNET
+
 Ligand-receptor interaction atlas within and between tumor cells and T cells in lung adenocarcinoma
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7294944/
 
