@@ -1,3 +1,8 @@
+## general single-cell tutorial
+https://pubmed.ncbi.nlm.nih.gov/33288955/ 
+https://scrnaseq-course.cog.sanger.ac.uk/website/index.html
+
+
 ## multimodal analysis
 ### MOFA+ 
 https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-02015-1
