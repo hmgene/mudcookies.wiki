@@ -1,5 +1,8 @@
 ## Introduction
 There are some tools for the identification of single-cell level polyadenylation change. Sierra uses splice-aware peaks trusting gene annotations https://pubmed.ncbi.nlm.nih.gov/32641141/
+There are emerging needs for alternative splicing tools for single cell data
+Alternative splicing in single-cell level gives us useful information to describe cell heterogeneity in immune cells [PMC7935992](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7935992/) [PMC7935992](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7935992/).
+
 
 four LUAD subtypes according to different APA factor expression patterns displayed distinct clinical results and oncogenic features related to tumor microenvironment including immune, metabolic, and hypoxic status.
 https://pubmed.ncbi.nlm.nih.gov/33815479/
