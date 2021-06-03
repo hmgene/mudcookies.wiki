@@ -10,7 +10,7 @@ https://pubmed.ncbi.nlm.nih.gov/33815479/
 ## Data
 [Nature Koo](https://www.nature.com/articles/s41586-021-03605-0) 
 https://github.com/adamh-broad/single_cell_intestine
-GSE92332
+GSE92332, smart-seq2
 
 
 ## Method
