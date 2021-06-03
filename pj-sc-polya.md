@@ -7,6 +7,12 @@ Alternative splicing in single-cell level gives us useful information to describ
 four LUAD subtypes according to different APA factor expression patterns displayed distinct clinical results and oncogenic features related to tumor microenvironment including immune, metabolic, and hypoxic status.
 https://pubmed.ncbi.nlm.nih.gov/33815479/
 
+## Data
+[Nature Koo](https://www.nature.com/articles/s41586-021-03605-0) 
+https://github.com/adamh-broad/single_cell_intestine
+GSE92332
+
+
 ## Method
 
 Percentage of Distal polyA site Usage Index (PDUI), which indicates lengthening (positive index) or shortening (negative index) of 3′ UTRs (Xia et al., 2014).
