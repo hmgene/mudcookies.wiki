@@ -1,6 +1,5 @@
 ## Introduction
-Why RNA-details are necessary. 
-https://www.nature.com/articles/nrg.2017.96
+Cancer-transcriptomics allows researchers to increase parameters to deal with cancer cell heterogeneity [29279605](https://pubmed.ncbi.nlm.nih.gov/29279605/)
 
 "RNA-Seq assays offer potential clinical benefits including the ability to detect expressed structural variants (SVs), alternative isoform usage and splicing variation, and global gene expression, all of which are known to be relevant for understanding the pathogenesis of myeloid malignancies." [PMID29279605](https://pubmed.ncbi.nlm.nih.gov/29279605/ )
 
