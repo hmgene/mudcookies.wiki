@@ -1,4 +1,7 @@
 ## Introduction
+Why RNA-details are necessary. 
+https://www.nature.com/articles/nrg.2017.96
+
 "RNA-Seq assays offer potential clinical benefits including the ability to detect expressed structural variants (SVs), alternative isoform usage and splicing variation, and global gene expression, all of which are known to be relevant for understanding the pathogenesis of myeloid malignancies." [PMID29279605](https://pubmed.ncbi.nlm.nih.gov/29279605/ )
 
 "In this work, we show that RNA-Seq based testing exceeds the current clinical standard of care for the assessment of myeloid malignancies, and provides the broadest range of genomic information, when compared to WES- and WGS-based approaches. Further, we develop a novel gene expression signature that allows for the restratification of cases classified by the current protocol as intermediate-risk AMLs into high- or low-risk subgroups, thereby allowing better risk stratification for clinical management. Finally, to demonstrate the utility of transcriptome-based testing in improving therapy selection in AML, we identify a subset of high-risk patients with dysregulated integrin signaling, which is potentially amenable to inhibitors of focal adhesion kinase (FAK). As therapeutic options for myeloid malignancies continue to evolve, a global transcriptome-based approach to diagnostics will allow reconfiguration of mutation- and expression-based predictors to best take advantage of new genomic information as it arises.[PMC8087683](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8087683)"
