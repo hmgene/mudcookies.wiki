@@ -1,4 +1,6 @@
 ## Introduction
+"RNA-Seq assays offer potential clinical benefits including the ability to detect expressed structural variants (SVs), alternative isoform usage and splicing variation, and global gene expression, all of which are known to be relevant for understanding the pathogenesis of myeloid malignancies." [PMID29279605](https://pubmed.ncbi.nlm.nih.gov/29279605/ )
+
 There are some tools for the identification of single-cell level polyadenylation change. Sierra uses splice-aware peaks trusting gene annotations https://pubmed.ncbi.nlm.nih.gov/32641141/
 There are emerging needs for alternative splicing tools for single cell data
 Alternative splicing in single-cell level gives us useful information to describe cell heterogeneity in immune cells [PMC7935992](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7935992/) [PMC7935992](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7935992/).
