@@ -29,3 +29,6 @@ GSE92332, smart-seq2, https://github.com/GenomicParisCentre/eoulsan/wiki/Smart-S
 
 Percentage of Distal polyA site Usage Index (PDUI), which indicates lengthening (positive index) or shortening (negative index) of 3′ UTRs (Xia et al., 2014).
 https://pubmed.ncbi.nlm.nih.gov/33815479/
+
+## Results
+
