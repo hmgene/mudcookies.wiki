@@ -19,6 +19,10 @@ four LUAD subtypes according to different APA factor expression patterns display
 https://pubmed.ncbi.nlm.nih.gov/33815479/
 
 ## Data
+Aberrant alternative splicing patterns found in lung cancer contribute to important cell functions. These include changes in splicing for the BCL2L1, MDM2, MDM4, NUMB and MET genes during lung tumourigenesis, to affect pathways involved in apoptosis, cell proliferation and cellular cohesion. changes in expression of QKI, RBM4, RBM5, RBM6, RBM10 and SRSF1 proteins regulate many of the most frequently referenced aberrant splicing events in lung cancer.[31152916](https://pubmed.ncbi.nlm.nih.gov/31152916/)
+
+
+
 [Nature Koo](https://www.nature.com/articles/s41586-021-03605-0) 
 https://github.com/adamh-broad/single_cell_intestine
 GSE92332, smart-seq2, https://github.com/GenomicParisCentre/eoulsan/wiki/Smart-Seq2-scRNA-seq-tutorial
