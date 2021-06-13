@@ -1,3 +1,6 @@
+"Single-cell transcriptomes corroborated lineage-specific metabolic identities and additional intra-lineage heterogeneity. Mitochondrial form and function differed across lineages, with clonogenicity correlating with mitochondrial activity. Targeting oxidative phosphorylation and glycolysis with inhibitors exposed lineage-rooted metabolic vulnerabilities of mammary progenitors."
+https://www.nature.com/articles/s42255-021-00388-6
+
 "a functional deficiency in c-Jun mediates dysfunction in exhausted human T cells, and that engineering CAR T cells to overexpress c-Jun renders them resistant to exhaustion, thereby addressing a major barrier to progress for this emerging class of therapeutic agents"
 https://pubmed.ncbi.nlm.nih.gov/31802004
 
