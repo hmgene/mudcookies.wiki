@@ -3,6 +3,9 @@
 
 To explore single-cell splicing heterogeneity in high resolution, we developed a novel computation framework, scAS, to detect differential splicing between groups at the single-cell level. We applied it to a published scRNA-seq dataset from the previous T-cell dataset [PMC7935992]. We compared results and found that our method is more robust against sampling and positional biases occurring at 3'UTRs. We also validated our findings in a single cell dataset from [moumita's singlecell]. Thus, systematic evaluation of differential splicing across T cells and premalignant basal cells and our understanding of the AS characteristics of TILs and will facilitate improvements to cancer diagnosis and treatment.
 
+CD44 represents a common biomarker of cancer stem cells, and promotes epithelial-mesenchymal transition. 
+CD44 alternative splicing https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7727191/
+
 Cancer-transcriptomics allows researchers to increase parameters to deal with cancer cell heterogeneity [29279605](https://pubmed.ncbi.nlm.nih.gov/29279605/)
 
 "RNA-Seq assays offer potential clinical benefits including the ability to detect expressed structural variants (SVs), alternative isoform usage and splicing variation, and global gene expression, all of which are known to be relevant for understanding the pathogenesis of myeloid malignancies." [PMID29279605](https://pubmed.ncbi.nlm.nih.gov/29279605/ )
