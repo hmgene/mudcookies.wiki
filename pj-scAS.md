@@ -5,6 +5,7 @@ To explore single-cell splicing heterogeneity in high resolution, we developed a
 
 motivation: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7935992
 
+lung cancer alternative splicing: https://pubmed.ncbi.nlm.nih.gov/31152916/
 
 general review : https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7902610/
 clinical translation: https://pubmed.ncbi.nlm.nih.gov/29279605/
