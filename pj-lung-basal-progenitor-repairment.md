@@ -1,3 +1,7 @@
+Breast system. MULTI-seq (multiplexing for scRNA-seq using lipid-tagged indices). Previously identified single-cell MEC markers35 verified their broad lineage identities (basal: ACTA2 and MYLK; luminal progenitor: ANKRD30A and SYTL2; mature luminal: SLPI and PROM1; Fig. 2d). MEC-specific metabolic identities with a relative enrichment of glycolysis terms in basal populations and of OXPHOS terms in luminal populations
+https://www.nature.com/articles/s42255-021-00388-6
+
+
 "Mitochondrial Oxidative Phosphorylation Regulates
 the Fate Decision between Pathogenic Th17 and
 Regulatory T Cells"
