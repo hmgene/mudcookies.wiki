@@ -7,6 +7,7 @@ motivation: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7935992
 
 
 general review : https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7902610/
+clinical translation: https://pubmed.ncbi.nlm.nih.gov/29279605/
 
 CD44 represents a common biomarker of cancer stem cells, and promotes epithelial-mesenchymal transition. 
 CD44 alternative splicing https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7727191/
