@@ -8,6 +8,8 @@ This is an example
 **Example**
 "Harmony, LIGER, and Seurat 3 are the recommended methods for batch integration. Due to its significantly shorter runtime, Harmony is recommended as the first method to try, with the other methods as viable alternatives" [31948481](https://pubmed.ncbi.nlm.nih.gov/31948481/). 
 
+## some literatures selected 
+- single vs bulk RNA in immunooncology study : https://www.sciencedirect.com/science/article/pii/S0959804921001532#bib37
 
 ## Literatures
 hmgene will reallocate the following literatures to where it should be soon.
