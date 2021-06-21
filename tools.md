@@ -1,3 +1,7 @@
+## gene name converter
+CD names to gene symbol
+https://www.genenames.org/help/rest/
+
 ## general single-cell tutorial
 https://pubmed.ncbi.nlm.nih.gov/33288955/ 
 https://scrnaseq-course.cog.sanger.ac.uk/website/index.html
