@@ -10,6 +10,7 @@ This is an example
 
 ## some literatures selected 
 - single vs bulk RNA in immunooncology study : https://www.sciencedirect.com/science/article/pii/S0959804921001532#bib37
+- spatial cell type identification : https://www.nature.com/articles/s41467-021-23807-4#MOESM1
 
 ## Literatures
 hmgene will reallocate the following literatures to where it should be soon.
