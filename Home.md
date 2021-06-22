@@ -1,16 +1,16 @@
 ## Usage of this Wiki 
 We collect some useful information in the wiki pages
-including topics and projects. Topics are made of works cited by references or your own opinion.
-Projects starting with pj- prefix may contain your proposals with the following structure
+including topics and projects. Topics are made of words, or sentences of your own opinion or cited by references.
+Out of topics you may begin to write projects. Project names start with pj- prefix. The contents of a project include your proposals in a formal structure. For example, the following structure is also acceptable: 
 - introduction & background study
-- methods & problems
-- results
+- problems and solutions, methods
+- results, (negative) findings
 - conclusion
-There is no standard form but try neat form for readers. Markup language provides useful citation methods:
+Please make it clean and well organized for readers. The Markup language provides useful citation methods:
 **Example**
 "Harmony, LIGER, and Seurat 3 are the recommended methods for batch integration. Due to its significantly shorter runtime, Harmony is recommended as the first method to try, with the other methods as viable alternatives" [31948481](https://pubmed.ncbi.nlm.nih.gov/31948481/). 
 
-## Literatures not yet reviewed  
+## Literatures not yet reviewed. Please move this to some topics   
 - single vs bulk RNA in immunooncology study : https://www.sciencedirect.com/science/article/pii/S0959804921001532#bib37
 - Spot-based Spatial cell-type Analysis by Multidimensional mRNA density estimation (SSAM) spatial cell type identification : https://www.nature.com/articles/s41467-021-23807-4#MOESM1
 
