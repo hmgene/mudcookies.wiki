@@ -1,10 +1,12 @@
-## A nice introduction to usage
-Thank you for using this wiki to collect and share your ideas. 
-Project pages can start with pj-, other page can be named by the key words.
-Any contributors can create a page and responsible for updating contents in that category.
-Please, use quotes and references when you write something. 
-This is an example 
-
+## Usage of this Wiki 
+We collect some useful information in the wiki pages
+including topics and projects. Topics are made of works cited by references or your own opinion.
+Projects starting with pj- prefix may contain your proposals with the following structure
+- introduction & background study
+- methods & problems
+- results
+- conclusion
+There is no standard form but try neat form for readers. Markup language provides useful citation methods:
 **Example**
 "Harmony, LIGER, and Seurat 3 are the recommended methods for batch integration. Due to its significantly shorter runtime, Harmony is recommended as the first method to try, with the other methods as viable alternatives" [31948481](https://pubmed.ncbi.nlm.nih.gov/31948481/). 
 
