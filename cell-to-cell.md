@@ -1,3 +1,6 @@
+review all cell-to-cell pairs https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7009724/
+
+
 Three approaches to infer ligand-receptor networks
 https://www.biorxiv.org/content/10.1101/2020.02.01.930602v2.full 
 
