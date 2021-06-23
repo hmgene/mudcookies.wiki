@@ -1,3 +1,7 @@
+Intestine stem-cell model tracking "Crypts that express oncogenic KRAS or PI3K secrete BMP ligands that suppress local stem cell activity, while changes in PDGFRloCD81+ stromal cells induced by crypts with oncogenic PI3K alter the WNT signalling environment."
+https://pubmed.ncbi.nlm.nih.gov/34079126/
+
+
 Breast system. MULTI-seq (multiplexing for scRNA-seq using lipid-tagged indices). Previously identified single-cell MEC markers35 verified their broad lineage identities (basal: ACTA2 and MYLK; luminal progenitor: ANKRD30A and SYTL2; mature luminal: SLPI and PROM1; Fig. 2d). MEC-specific metabolic identities with a relative enrichment of glycolysis terms in basal populations and of OXPHOS terms in luminal populations
 https://www.nature.com/articles/s42255-021-00388-6
 
