@@ -1,3 +1,6 @@
+highthrouput MHC binding assay, MHCnuggets https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7056596/
+
+
 antigen.garnish: "In patient tumors, neoantigens with high dissimilarity were unique, enriched for hydrophobic sequences, and correlated with survival after PD-1 checkpoint therapy in patients with non-small cell lung cancer independent of predicted MHC affinity."
 https://pubmed.ncbi.nlm.nih.gov/31606370/
 
