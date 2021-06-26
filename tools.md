@@ -1,4 +1,10 @@
 ## gene name converter
+
+differential abundance testing 
+https://www.biorxiv.org/content/10.1101/2020.11.23.393769v1
+https://github.com/MarioniLab/miloR
+
+
 CD names to gene symbol
 https://www.genenames.org/help/rest/
 
