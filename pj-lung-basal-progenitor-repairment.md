@@ -1,3 +1,7 @@
+CREs of COVID-19 related genes
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7688309/
+
+
 Intestine stem-cell model tracking "Crypts that express oncogenic KRAS or PI3K secrete BMP ligands that suppress local stem cell activity, while changes in PDGFRloCD81+ stromal cells induced by crypts with oncogenic PI3K alter the WNT signalling environment."
 https://pubmed.ncbi.nlm.nih.gov/34079126/
 
