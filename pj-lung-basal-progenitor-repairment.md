@@ -1,3 +1,6 @@
+Precancer mechanism in Esophageal epithelium, not immune but NOTCH1 normal epitellium progenitor mechanism. 
+https://www.biorxiv.org/content/10.1101/2021.06.25.449880v1
+
 CREs of COVID-19 related genes
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7688309/
 
