@@ -1,3 +1,7 @@
+Keywords: Acute myeloblastic leukemia; CAR-T cell; CAR-T cell immunotherapy; CD33+ leukemic stem cells; Cancer stem cells; mAB-based therapy.
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7106116/
+
+
 "AML groups consisted of M1 (acute myeloblastic leukemia with minimal maturation), M2 (acute myeloblastic leukemia with maturation), M3 (acute promyelocytic leukemia), M4 (acute myelomonocytic leukemia), M5 (acute monocytic leukemia), and M7 (acute megakaryoblastic leukemia)."[PMC5295391]
 
 | feature | alias | description | reference |
