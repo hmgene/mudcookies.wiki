@@ -3,6 +3,9 @@
 [manuscript](https://docs.google.com/document/d/18iG0UUD7IZ7XP9jSWpKiUourieQxQ4j_VzSYm4YYL2I/edit)
 https://www.nature.com/articles/s41586-021-03605-0
 
+ alternative splicing, immune activity, non-coding RNA. Table 1 summary
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8071365/
+
 alternative splicing (AS), nonsense-mediated RNA decay (NMD), AS-NMD, gene expression regulation https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7764535/
 
 
