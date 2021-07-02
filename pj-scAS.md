@@ -3,6 +3,10 @@
 [manuscript](https://docs.google.com/document/d/18iG0UUD7IZ7XP9jSWpKiUourieQxQ4j_VzSYm4YYL2I/edit)
 https://www.nature.com/articles/s41586-021-03605-0
 
+MOCCASIN: a method for correcting for known and unknown confounders in RNA splicing analysis
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8184769/
+
+
  alternative splicing, immune activity, non-coding RNA. Table 1 summary
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8071365/
 
