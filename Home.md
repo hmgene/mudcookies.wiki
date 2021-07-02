@@ -11,7 +11,7 @@ Please make it clean and well organized for readers. The Markup language provide
 "Harmony, LIGER, and Seurat 3 are the recommended methods for batch integration. Due to its significantly shorter runtime, Harmony is recommended as the first method to try, with the other methods as viable alternatives" [31948481](https://pubmed.ncbi.nlm.nih.gov/31948481/). 
 
 ## Literatures not yet reviewed. Please move this to some topics   
-
+- seq2seq https://lena-voita.github.io/nlp_course/seq2seq_and_attention.html
 - single vs bulk RNA in immunooncology study : https://www.sciencedirect.com/science/article/pii/S0959804921001532#bib37
 - Spot-based Spatial cell-type Analysis by Multidimensional mRNA density estimation (SSAM) spatial cell type identification : https://www.nature.com/articles/s41467-021-23807-4#MOESM1
 
