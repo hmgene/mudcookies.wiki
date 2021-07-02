@@ -1,3 +1,10 @@
+relevant role for nasal goblet and ciliated cells as early viral targets and potential reservoirs of SARS-CoV-2 infection
+https://www.jci.org/articles/view/148517
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7280877/
+
+remarkable diversity and heterogeneity among SARS-CoV-2 RNA+ host cells, including developing/immature and interferon-responsive ciliated cells, KRT13+ “hillock”-like cells, and unique subsets of secretory, goblet, and squamous cells. Finally, SARS-CoV-2 RNA+ cells, as compared to uninfected bystanders, are enriched for genes involved in susceptibility (e.g., CTSL, TMPRSS2) or response (e.g., MX1, IFITM3, EIF2AK2) to infection. Together, this work defines both protective and detrimental host responses to SARS-CoV-2, determines the direct viral targets of infection, and suggests that failed anti-viral epithelial immunity in the nasal mucosa may underlie the progression to severe COVID-19.
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7899452/
+
 Precancer mechanism in Esophageal epithelium, not immune but NOTCH1 normal epitellium progenitor mechanism. 
 https://www.biorxiv.org/content/10.1101/2021.06.25.449880v1
 
