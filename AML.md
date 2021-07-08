@@ -1,3 +1,5 @@
+TET2 splicing model in hematopoiesis and hematopoietic diseases https://www.nature.com/articles/leu2013337
+
 Clonal evolution https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7577981/
 
 How TARGET, BEAT AML are used https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8087683/
