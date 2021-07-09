@@ -1,3 +1,6 @@
+Seq-to-seq, language model may fit to molecular sequence model
+https://lena-voita.github.io/nlp_course/seq2seq_and_attention.html?fbclid=IwAR1aFnzgEwQsckMyFUtBKWHwDuLgEVuobVys0MpliCW5alKA30w6QS0vXuA
+
 Literature learning
 https://www.sciencedirect.com/science/article/pii/S1074761319304959#sec4
 
