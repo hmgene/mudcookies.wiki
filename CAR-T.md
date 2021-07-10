@@ -1,3 +1,7 @@
+acute myeloid leukemia; cellular therapy; chimeric antigen receptor; immunotherapy; microenvironment.
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7058784/
+
+
 "major limitations of cell squeezing is its inability to be utilized for plasmid DNA-based transfection, which is a central process of genome editing. Plasmid DNA delivery is significantly challenging because it is required to pass through the cellular membrane first, survive the nuclease-rich cytosol environment, and then enter the nuclear envelope. Because of this complication, transfection using plasmid DNA has not yet been demonstrated for cell squeezing in the absence of an external electrical apparatus.(24) "
 https://pubmed.ncbi.nlm.nih.gov/34142817/
 
