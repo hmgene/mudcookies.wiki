@@ -3,6 +3,13 @@
 
 
 [manuscript](https://docs.google.com/document/d/18iG0UUD7IZ7XP9jSWpKiUourieQxQ4j_VzSYm4YYL2I/edit)
+
+
+chimeric antigen receptor, cellular therapy, immunotherapy, acute myeloid leukemia, microenvironment
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7058784/
+
+Acute myeloid leukemia, Microenvironment, Single-cell RNA sequencing, Immune phenotypes, Bone marrow, Immune cells, Myeloid cells, T lymphocytes https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7919996/
+
 https://www.nature.com/articles/s41586-021-03605-0
 review:
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7772363/
