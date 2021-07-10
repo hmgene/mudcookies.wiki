@@ -1,3 +1,5 @@
+CD97 expression is associated with poor overall survival in acute myeloid leukemia
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7473776/
 
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6280667/
 
