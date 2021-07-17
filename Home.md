@@ -1,6 +1,6 @@
-## Usage of this Wiki 
-We collect some useful information in the wiki pages
-including topics and projects. Topics are made of words, or sentences of your own opinion or cited by references.
+## Don't forget once you collect it
+Collected keywords and unrelated sentences can make topics and concepts. 
+Topics are made of words, or sentences of your own opinion or cited by references.
 Out of topics you may begin to write projects. Project names start with pj- prefix. The contents of a project include your proposals in a formal structure. For example, the following structure is also acceptable: 
 - introduction & background study
 - problems and solutions, methods
