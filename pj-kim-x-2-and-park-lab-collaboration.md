@@ -9,6 +9,28 @@ Your idea is the value. Automation and software suits are already available some
 [BioTuring](https://blog.bioturing.com/)), but this also means that well-planned contributions in significant problems will
 get more credit in the real market soon.  
 
+## Meetings
+### 07/22/2021 
+- 오주성
+GPCR-ligand interaction directionality (agonist vs antagonist)
+db: IUPHAR CODA
+feature: select 7k features using DRAGON | filter 1D,2D > 2-3k features | filter by RF importance > 990 features 
+issues: RF vs SVD ( comment: cross reference identification)
+
+SoEM 
+application : human bladder cancer microbiome profiling
+method : k-mer-based improvement
+
+진소영
+1. small-organelle enriched metagenomics: 
+2. strobilation mechanisms of jellyfish: comment, model-based probablistic clustering 
+
+paracentropogon rubripinnis (미역치)
+perforin in fish and immunology in human https://www.pnas.org/content/117/38/23717
+
+김성민
+plastic dissimilation project
+
 
 ## Candidate Projects
 
