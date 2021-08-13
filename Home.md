@@ -13,6 +13,7 @@ Please make it clean and well organized for readers. The Markup language provide
 ## Literatures not yet reviewed. Please move this to some topics   
 - Cancer & SARS-CoV-2 
   - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7959277/
+  - https://www.nature.com/articles/s41577-021-00588-x?utm_source=facebook&utm_medium=social&utm_content=organic&utm_campaign=NGMT_USG_JC01_GL_NRJournals&fbclid=IwAR2wKQIzegKVujQtDBXGsFgm_lDRo8AsxtwyYidptI0rV-fjCVszffZD-c8
 - seq2seq https://lena-voita.github.io/nlp_course/seq2seq_and_attention.html
 - single vs bulk RNA in immunooncology study : https://www.sciencedirect.com/science/article/pii/S0959804921001532#bib37
 - Spot-based Spatial cell-type Analysis by Multidimensional mRNA density estimation (SSAM) spatial cell type identification : https://www.nature.com/articles/s41467-021-23807-4#MOESM1
