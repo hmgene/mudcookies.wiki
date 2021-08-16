@@ -1,3 +1,5 @@
+A hypoxia risk signature for the tumor immune microenvironment evaluation and prognosis prediction in acute myeloid leukemia https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8289869/
+
 BeatAML original paper https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6280667/
 
 CD97 expression is associated with poor overall survival in acute myeloid leukemia
