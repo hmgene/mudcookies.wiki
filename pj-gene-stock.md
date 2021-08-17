@@ -5,5 +5,5 @@ Finding genes that are frequently mentioned in the literature on your own is slo
 
 We propose to develop a gene stock system in which the researcher's subject is simultaneously constructed in the system. An additional expert system allows you to invest and earn according to new genes value changes just like the stock market.
 
-## Learn from a stock market system
-Like ETF we can also develop a set of genes in a system, which provide transactions of co-expressed genes for a particular cell condition.  When a single gene inclusion matters it is a good indication of a cell type or function. Inferring genetic networks from the gene frequency data becomes clear when using user's evaluation, or gene value. 
+## Applications
+Similar to ETFs, gene sets can also be developed in systems that provide trading of co-expressed genes for specific cellular conditions. When single gene inclusion is important, this is a good indicator of cell type or function. Inferring gene networks from gene frequency data becomes clear when using user ratings or gene values.
