@@ -1,0 +1,4 @@
+## Summary
+Finding key genes is an important task to identify cell types and states. This task is concurrently conduced when cell types are defined using single cell data. But, their novelty is uncertain unless follow-up experiments and literature mining are conducted. Out of big search space, we can reduce complexity by using existing gene-set identification or functional analysis tools. However, these tools neither reflect current trends in the field nor provide possibility of usefulness in other research area. 
+
+Looking and frequency of reference in the literature is a way to look at the gene interest, but this way is always behind the front-end researchers intend. Therefore, we propose to setup a chart system for interesting genes by letting it freely voted by users. Users may invest values on the new gene trend as do in stock markets.
