@@ -1,3 +1,7 @@
+
+https://www.nature.com/articles/s41577-021-00588-x?utm_source=facebook&utm_medium=social&utm_content=organic&utm_campaign=NGMT_USG_JC01_GL_NRJournals&fbclid=IwAR3iq_bjyTSnjnjn7dnLlKX_X0tjw5uaTCTwWvp5V6C8l3e3e8I3WGDWaN0
+
+
 relevant role for nasal goblet and ciliated cells as early viral targets and potential reservoirs of SARS-CoV-2 infection
 https://www.jci.org/articles/view/148517
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7280877/
