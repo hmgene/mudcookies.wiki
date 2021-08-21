@@ -1,3 +1,6 @@
+Microwell-seq, 40 patients and 3 healthy donors, Patients with ribosomal protein high progenitor cells had a low remission rate.
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7517826/
+
 A hypoxia risk signature for the tumor immune microenvironment evaluation and prognosis prediction in acute myeloid leukemia https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8289869/
 
 BeatAML original paper https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6280667/
