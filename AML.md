@@ -1,3 +1,8 @@
+
+AML, machine learning, classification, clustering, leukaemia
+single-cell data could help disentangle cell heterogeneity in AML by identifying distinct core molecular signatures of leukemic cell subsets.
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8117935/
+
 Microwell-seq, 40 patients and 3 healthy donors, Patients with ribosomal protein high progenitor cells had a low remission rate.
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7517826/
 
