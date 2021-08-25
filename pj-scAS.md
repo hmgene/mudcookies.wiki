@@ -4,6 +4,7 @@
 
 [manuscript](https://docs.google.com/document/d/18iG0UUD7IZ7XP9jSWpKiUourieQxQ4j_VzSYm4YYL2I/edit)
 
+CD44 alternative splicing senses intragenic DNA methylation in tumors via direct and indirect mechanisms
 Here, we found that HCT116 colon carcinoma cells inactivated for the DNA methylases DNMT1/3b undergo a partial epithelial to mesenchymal transition associated with increased CD44 variant exon skipping.
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8216461/
 
