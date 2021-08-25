@@ -8,6 +8,7 @@ CD44 alternative splicing senses intragenic DNA methylation in tumors via direct
 Here, we found that HCT116 colon carcinoma cells inactivated for the DNA methylases DNMT1/3b undergo a partial epithelial to mesenchymal transition associated with increased CD44 variant exon skipping.
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8216461/
 
+CD44: A Multifunctional Cell Surface Adhesion Receptor Is a Regulator of Progression and Metastasis of Cancer Cells
 Keywords: CD44, cancer, metastasis, hyaluronic acid, migration, angiogenesis, invasion, CD44-ICD
 The variant isoforms of CD44 (CD44v) comprises of exon 6–15 spliced at various sites between exons 5 and 16 of the standard isoform (Goodison et al., 1999; Zeilstra et al., 2014). Keratinocytes, macrophages, and select epithelial cells express the variant CD44 (CD44v) isoforms and are present on tissues at various stages of development (Sneath and Mangham, 1998). In normal tissues, the importance of CD44 is vital in the regulation of hyaluronic metabolism, activation of lymphocytes, and release of cytokines. However, targeting of CD44 resulting in its loss leads to the disruption of hyaluronic metabolism, wound healing, and keratinocyte proliferation (Yu and Stamenkovic, 1999). 
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5339222/
