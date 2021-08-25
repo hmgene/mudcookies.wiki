@@ -1,3 +1,8 @@
+Alternative splicing redefines landscape of commonly mutated genes in acute myeloid leukemia
+Keywords: AML; DHX34; EZH2; alternative splicing; cancer.
+https://pubmed.ncbi.nlm.nih.gov/33876749/
+PMC8054020
+
 Single cell RNA sequencing of AML initiating cells reveals RNA-based evolution during disease progression. 
 https://pubmed.ncbi.nlm.nih.gov/34244611/
 
