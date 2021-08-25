@@ -1,7 +1,7 @@
 Single cell RNA sequencing of AML initiating cells reveals RNA-based evolution during disease progression. 
 https://pubmed.ncbi.nlm.nih.gov/34244611/
 
-
+Taming Cell-to-Cell Heterogeneity in Acute Myeloid Leukaemia With Machine Learning
 AML, machine learning, classification, clustering, leukaemia
 single-cell data could help disentangle cell heterogeneity in AML by identifying distinct core molecular signatures of leukemic cell subsets.
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8117935/
