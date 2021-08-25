@@ -4,6 +4,8 @@
 
 [manuscript](https://docs.google.com/document/d/18iG0UUD7IZ7XP9jSWpKiUourieQxQ4j_VzSYm4YYL2I/edit)
 
+alternative splicing, splice variants, cancer pathobiology, drug resistance
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8306420/
 
 chimeric antigen receptor, cellular therapy, immunotherapy, acute myeloid leukemia, microenvironment
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7058784/
