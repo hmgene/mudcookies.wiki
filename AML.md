@@ -1,3 +1,13 @@
+Single cell RNA sequencing of AML initiating cells reveals RNA-based evolution during disease progression
+https://www.nature.com/articles/s41375-021-01338-7
+
+Fusion gene map of acute leukemia revealed by transcriptome sequencing of a consecutive cohort of 1000 cases in a single center
+https://www.nature.com/articles/s41408-021-00504-5
+
+
+NOTCH2 and FLT3 gene mis-splicings are common events in patients with acute myeloid leukemia (AML): new potential targets in AML
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4007608
+
 Alternative splicing redefines landscape of commonly mutated genes in acute myeloid leukemia
 Keywords: AML; DHX34; EZH2; alternative splicing; cancer.
 https://pubmed.ncbi.nlm.nih.gov/33876749/
