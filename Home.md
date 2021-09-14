@@ -1,4 +1,4 @@
-## Never met success? Maybe it hasn't came yet. 
+## Never met success? Maybe it hasn't come yet. 
 "because works produced during hot streaks garner substantially more impact, the uncovered hot streaks fundamentally drive the collective impact of an individual, and ignoring this leads us to systematically overestimate or underestimate the future impact of a career"
 https://www.nature.com/articles/s41586-018-0315-8
 
