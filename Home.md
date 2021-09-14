@@ -1,3 +1,7 @@
+## Our performance has a mode and it's time is random
+"because works produced during hot streaks garner substantially more impact, the uncovered hot streaks fundamentally drive the collective impact of an individual, and ignoring this leads us to systematically overestimate or underestimate the future impact of a career"
+https://www.nature.com/articles/s41586-018-0315-8
+
 ## Don't forget once you collect it
 Collected keywords and unrelated sentences can make topics and concepts. 
 Topics are made of words, or sentences of your own opinion or cited by references.
