@@ -1,6 +1,9 @@
-## Our performance has a mode and it's time is random
+## Never met success? Maybe it hasn't came yet. 
 "because works produced during hot streaks garner substantially more impact, the uncovered hot streaks fundamentally drive the collective impact of an individual, and ignoring this leads us to systematically overestimate or underestimate the future impact of a career"
 https://www.nature.com/articles/s41586-018-0315-8
+
+"a particular sequence of exploration followed by exploitation, where the transition from exploration to exploitation closely traces the onset of a hot streak." https://arxiv.org/abs/2103.01256
+
 
 ## Don't forget once you collect it
 Collected keywords and unrelated sentences can make topics and concepts. 
