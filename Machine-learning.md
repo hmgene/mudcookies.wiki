@@ -1,3 +1,6 @@
+A guide to machine learning for biologists
+https://www.nature.com/articles/s41580-021-00407-0
+
 Seq-to-seq, language model may fit to molecular sequence model
 https://lena-voita.github.io/nlp_course/seq2seq_and_attention.html?fbclid=IwAR1aFnzgEwQsckMyFUtBKWHwDuLgEVuobVys0MpliCW5alKA30w6QS0vXuA
 
