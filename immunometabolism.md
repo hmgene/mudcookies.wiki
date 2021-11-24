@@ -1,3 +1,6 @@
+
+https://www.nature.com/articles/s41565-021-01000-4?fbclid=IwAR3sdPLtbYC5ehFOLFjl8JeuPv1Xl2UgjaOwRnlbyUNDAmgOOVaXuYYhDWA
+
 Ferroptosis: mechanisms, biology and role in disease
 https://www.nature.com/articles/s41580-020-00324-8
 
