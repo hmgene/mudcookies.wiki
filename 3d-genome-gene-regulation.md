@@ -1,0 +1,7 @@
+### ABC model
+DE-G and DP-G contacts are tested using CRISPR perterbation at the DNA elements.
+ABC model : 
+`
+ABC_score = A_e x C_e,g / sum( A_e x C_eg ) for all e
+`
+ (nat.genetics 2019) https://www.nature.com/articles/s41588-019-0538-0 
