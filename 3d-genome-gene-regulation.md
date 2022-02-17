@@ -6,4 +6,6 @@ ABC model :
 ABC_score = A_e x C_e,g / sum( A_e x C_eg ) for all e
 `
 
+### Methods
+web programming : https://www.youtube.com/watch?v=t1aXuJkmTg8&ab_channel=TechLead
  
