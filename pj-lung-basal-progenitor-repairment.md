@@ -1,3 +1,5 @@
+scarring vs wound healing : https://www.sciencedirect.com/science/article/abs/pii/S1934590921005257
+
 immune invasion before tumor invasion: mmune evasion before tumour invasion in early lung squamous carcinogenesis
 
 https://www.nature.com/articles/s41467-021-26685-y.pdf?fbclid=IwAR2r8kHDGN8crPNcX8crpnCmTWs78SXagjq30JF877QGy5qfrqQlZF_Sx1M : Evolutionary metabolic landscape from
