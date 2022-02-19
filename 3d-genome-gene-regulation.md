@@ -1,3 +1,6 @@
+MYC - enhancer docking :
+https://www.sciencedirect.com/science/article/pii/S2211124718304017?via%3Dihub#fig1
+
 ### ABC model
 (nat.genetics 2019) https://www.nature.com/articles/s41588-019-0538-0  : DE-G and DP-G contacts are tested using CRISPR perterbation at the DNA elements.
 ABC model : 
