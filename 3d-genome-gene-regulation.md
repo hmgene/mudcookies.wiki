@@ -1,5 +1,9 @@
+### tools
+4DNucleome browser : https://twitter.com/jmuiuc/status/1496306341560086528?t=hug1GEHjgJjkcwWD2r4cTQ&s=09&fbclid=IwAR2YAUDpHjnn8OWqY1lNKzllK-s3diVbY4H2HMAxrGq0ReGZnmt8OVtBexU
+
 ### Super Enhancer model
 Original paper: https://pubmed.ncbi.nlm.nih.gov/24119843/
+
 
 
 ### ABC model
