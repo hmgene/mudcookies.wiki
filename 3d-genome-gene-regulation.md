@@ -4,7 +4,8 @@
 ### Super Enhancer model
 Original paper: https://pubmed.ncbi.nlm.nih.gov/24119843/
 
-
+### Cotranscriptional Regulation
+MYC pause releases (RichardYoung2010cell) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2864022/
 
 ### ABC model
 (nat.genetics 2019) https://www.nature.com/articles/s41588-019-0538-0  : DE-G and DP-G contacts are tested using CRISPR perterbation at the DNA elements.
