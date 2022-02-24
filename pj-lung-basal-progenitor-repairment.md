@@ -1,3 +1,6 @@
+TRM CCL5 Human mucosal tissue-resident memory T cells in health and disease https://www.nature.com/articles/s41385-021-00467-7
+
+
 multi-omics LUAD : epithelial-mesenchymal transition (EMT) as well as other inflammatory and oncogenic signaling pathways, such as tumor necrosis factor alpha (TNF-α), mTOR, and MYC, were enriched in the DP group  https://www.cell.com/cell/fulltext/S0092-8674(20)30676-0?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0092867420306760%3Fshowall%3Dtrue
 
 
