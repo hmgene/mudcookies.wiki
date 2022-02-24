@@ -1,3 +1,7 @@
+epigenetically Runx/Jun ..
+CCL5 + CD69
+https://www.nature.com/articles/s41467-020-15375-w
+
 TRM CCL5 Human mucosal tissue-resident memory T cells in health and disease https://www.nature.com/articles/s41385-021-00467-7
 
 
