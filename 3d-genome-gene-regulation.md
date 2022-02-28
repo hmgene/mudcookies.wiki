@@ -3,6 +3,9 @@
 
 ### Super Enhancer model
 Original paper: https://pubmed.ncbi.nlm.nih.gov/24119843/
+Review: https://www.sciencedirect.com/science/article/pii/S0955067422000114
+BG15n effect prediction ~ AR binding at the promoter (B) + ac (A) + AR 3D contacts (B) +  PPI (CTCF, and  TF-TF interactions)  (d)
+
 
 ### Cotranscriptional Regulation
 - MYC pause releases (RichardYoung2010cell) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2864022/
