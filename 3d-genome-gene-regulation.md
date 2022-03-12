@@ -7,7 +7,7 @@ docking simulator :https://vina.scripps.edu/
 - Original paper: https://pubmed.ncbi.nlm.nih.gov/24119843/
 - Review 2022: https://www.sciencedirect.com/science/article/pii/S0955067422000114
 BG15n effect prediction ~ AR binding at the promoter (B) + ac (A) + AR 3D contacts (B) +  PPI (CTCF, and  TF-TF interactions)  (d)
-
+- cell identification problem, 2D profiling :https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4197132/
 
 ### Cotranscriptional Regulation
 - MYC pause releases (RichardYoung2010cell) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2864022/
