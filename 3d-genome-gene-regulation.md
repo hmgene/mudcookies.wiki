@@ -13,6 +13,9 @@ BG15n effect prediction ~ AR binding at the promoter (B) + ac (A) + AR 3D contac
 - MYC pause releases (RichardYoung2010cell) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2864022/
 - PolII associated model  : https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7410051/
 
+## Pol2 model
+Pause regulates initiation: https://www.nature.com/articles/s41467-019-11536-8
+
 ### ABC model
 (nat.genetics 2019) https://www.nature.com/articles/s41588-019-0538-0  : DE-G and DP-G contacts are tested using CRISPR perterbation at the DNA elements.
 ABC model : 
