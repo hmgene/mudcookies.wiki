@@ -1,3 +1,7 @@
+Sam Jane, natmed 2019, https://www.nature.com/articles/s41591-018-0323-0
+Clinically, the optimal management of pre-invasive airway lesions remains unclear, despite the availability of surgery, radiotherapy, and ablative techniques5
+
+
 inflammation and regeneration https://www.nature.com/articles/s41578-022-00426-z.epdf?sharing_token=lAmIhKkCWZ89HeYivkij7tRgN0jAjWel9jnR3ZoTv0OVBb7k2goEHTVMxYBNTLMcPrftdowZa8eSpOIMNxT0XUEaaXKTLmP0Hx3bl9-F-n-kVL6xXAEdJZ34QVBtJA9LmjlXUFfw1X_o44j7AwtJH3LyMIp3Uuq_CocMqJKyXbw%3D
 
 CSC model : x ~ CSC, y~non-stem CC, w~damaged, z~undamaged, v(**plasticity**) differently expressed ALDH isoforms as well as an activation of motility and ECM interaction in the ALDH+ population while sphere cultures were characterized by altered cholesterol homeostasis and TNF/NF-κB signaling, which may explain the observed differences. The observed CSC marker dynamics were concomitant with an upregulation of Wnt signaling protein β-catenin. Interestingly, this was accompanied by significantly lower expression levels of epithelial marker E-cadherin as well as reduced methylation of the activating histone mark H3K4 and H3K36 after proton irradiation in comparison with photons.    https://www.cell.com/cell-reports/fulltext/S2211-1247(22)00146-2?fbclid=IwAR23dFJAvGyXQOq1_uwRQ3jWnclFWqFVJoQP5pfLAB7nhDPMb0bpVlj404Y
