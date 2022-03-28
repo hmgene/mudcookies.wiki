@@ -1,3 +1,5 @@
+Gryder, PolII consendation and hyper acetylation https://pubs.acs.org/doi/full/10.1021/acschembio.1c01000
+
 R. young BRD4,Pol2 in LLP https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8675292/
 
 Liquid-Liquid-Phase (LLP) Separation in the active enhancer clusters https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6709854/
