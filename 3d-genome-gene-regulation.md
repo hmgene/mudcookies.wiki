@@ -1,3 +1,5 @@
+R. young BRD4,Pol2 in LLP https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8675292/
+
 Liquid-Liquid-Phase (LLP) Separation in the active enhancer clusters https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6709854/
 
 brd4: https://reader.elsevier.com/reader/sd/pii/S0092867419309560?token=32F203CA5D88799AC6231CAEEC473CE81377CD8527724510E7E222A49AE496DC2F0AD58FBCD63007B26EBF48D03FCFDE&originRegion=us-east-1&originCreation=20220317170749
