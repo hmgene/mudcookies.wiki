@@ -1,3 +1,5 @@
+Shell theory: core: Pol2, med: Histone, outer: TF, 3D contact frequency Pol2 > Histone > TF
+ 
 Gryder, PolII consendation and hyper acetylation https://pubs.acs.org/doi/full/10.1021/acschembio.1c01000
 
 R. young BRD4,Pol2 in LLP https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8675292/
