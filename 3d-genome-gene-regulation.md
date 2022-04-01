@@ -1,3 +1,5 @@
+CTCF insulating effect https://www.cell.com/cell/pdf/S0092-8674(17)31317-X.pdf
+
 Shell theory: core: Pol2, med: Histone, outer: TF, 3D contact frequency Pol2 > Histone > TF
  
 Gryder, PolII consendation and hyper acetylation https://pubs.acs.org/doi/full/10.1021/acschembio.1c01000
