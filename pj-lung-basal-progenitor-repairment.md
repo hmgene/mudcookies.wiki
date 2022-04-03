@@ -1,4 +1,4 @@
-TNF-a CD4 https://www.nature.com/articles/s41590-021-01065-2?fbclid=IwAR2nfGyVYPmAyauTyqG4hVr8L9rDwW90TtFFbPRWQwaSY-zlIpUpY1-aIOE#citeas
+@CD4 by  lowered mitochondrial aspartatete => increased ribosome-ER biogenesis => high TNFa https://www.nature.com/articles/s41590-021-01065-2?fbclid=IwAR2nfGyVYPmAyauTyqG4hVr8L9rDwW90TtFFbPRWQwaSY-zlIpUpY1-aIOE#citeas
 https://ij.hapres.com/htmls/IJ_1464_Detail.html
 
 
