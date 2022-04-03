@@ -1,3 +1,7 @@
+TNF-a CD4 https://www.nature.com/articles/s41590-021-01065-2?fbclid=IwAR2nfGyVYPmAyauTyqG4hVr8L9rDwW90TtFFbPRWQwaSY-zlIpUpY1-aIOE#citeas
+https://ij.hapres.com/htmls/IJ_1464_Detail.html
+
+
 Sam Jane, natmed 2019, https://www.nature.com/articles/s41591-018-0323-0
 Clinically, the optimal management of pre-invasive airway lesions remains unclear, despite the availability of surgery, radiotherapy, and ablative techniques5
 
