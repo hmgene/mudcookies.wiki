@@ -1,3 +1,5 @@
+histone acetylation stimulates transcription of paused genes by release of Pol II into elongation, and that increased acetylation is not a consequence of their enhanced expression. https://academic.oup.com/nar/article/48/9/4877/5820882
+
 CTCF insulating effect https://www.cell.com/cell/pdf/S0092-8674(17)31317-X.pdf
 
 Shell theory: core: Pol2, med: Histone, outer: TF, 3D contact frequency Pol2 > Histone > TF
