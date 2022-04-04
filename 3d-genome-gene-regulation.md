@@ -1,3 +1,7 @@
+“H3K27ac can actively promote transcription at two temporally distinct stages” https://www.nature.com/articles/nrm3889
+
+high mobility group N (HMGN) proteins. https://www.nature.com/articles/s42003-022-03099-0
+
 histone acetylation stimulates transcription of paused genes by release of Pol II into elongation, and that increased acetylation is not a consequence of their enhanced expression. https://academic.oup.com/nar/article/48/9/4877/5820882
 
 CTCF insulating effect https://www.cell.com/cell/pdf/S0092-8674(17)31317-X.pdf
