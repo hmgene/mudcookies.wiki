@@ -1,4 +1,4 @@
-Phase separation transcriptional condensates, transition points at a particular number of binding sites.  
+Phase separation transcriptional condensates, transition points at a particular number of binding sites. It will also support how multi-3D-contacts become more predictive model the binding sites model.  
 https://pubmed.ncbi.nlm.nih.gov/31398323/
 
 GR forms phase-separated condensates
