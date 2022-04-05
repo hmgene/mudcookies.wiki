@@ -1,3 +1,6 @@
+Phase separation transcriptional condensates 
+https://pubmed.ncbi.nlm.nih.gov/31398323/
+
 “H3K27ac can actively promote transcription at two temporally distinct stages” https://www.nature.com/articles/nrm3889
 
 high mobility group N (HMGN) proteins. https://www.nature.com/articles/s42003-022-03099-0
