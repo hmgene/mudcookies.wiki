@@ -1,5 +1,8 @@
-Phase separation transcriptional condensates 
+Phase separation transcriptional condensates, transition points at a particular number of binding sites.  
 https://pubmed.ncbi.nlm.nih.gov/31398323/
+
+GR forms phase-separated condensates
+https://www.pnas.org/doi/10.1073/pnas.2024685118
 
 “H3K27ac can actively promote transcription at two temporally distinct stages” https://www.nature.com/articles/nrm3889
 
