@@ -1,3 +1,6 @@
+A conceptual framework for understanding phase separation and addressing open questions and challenges
+- coacervation, percolation(networking transition) vs phase separation (density)
+
 Writing methods:
 https://www.nature.com/articles/nature16546
 Gryder, https://www.nature.com/articles/s41588-019-0534-4
