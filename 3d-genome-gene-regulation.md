@@ -1,3 +1,6 @@
+Mechanistic modeling of chromatin folding to understand function : bridge-induced vs loop extrusion attraction models https://www.nature.com/articles/s41592-020-0852-6
+
+
 A conceptual framework for understanding phase separation and addressing open questions and challenges
 - coacervation, percolation(networking transition) vs phase separation (density)
 
