@@ -1,3 +1,6 @@
+## collections
+bioinformatic workbook https://bioinformaticsworkbook.org/
+
 ## gene name converter
 
 differential abundance testing 
