@@ -1,3 +1,21 @@
+## bioinformatics
+Deep convolutional neural networks (CNNs) achieve the current state of the art at predicting gene expression from DNA sequences for the human and mouse genomes
+- Deep learning sequence-based ab initio prediction of variant effects on expression and disease risk
+- Cross-species regulatory sequence activity prediction.
+- Sequential regulatory activity prediction across chromosomes with convolutional neural networks
+- Predicting mRNA abundance directly from genomic sequence using deep convolutional neural networks
+- Effective gene expression prediction from sequence by integrating long-range interactions
+
+https://kipoi.org/:  It currently contains 2199 different models, covering canonical predictive tasks in transcriptional and post-transcriptional gene regulation.
+
+ : 
+
+Histone hyperacetylation disrupts core gene regulatory architecture in rhabdomyosarcoma : hyperacetylation selectively halts CR TF transcription. Hyperacetylation removes RNA polymerase II (RNA Pol II) from core regulatory genetic elements, and eliminates RNA Pol II but not BRD4 phase condensates.
+
+YY1 Is a Structural Regulator of Enhancer-Promoter Loops : CTCF-CTCF interactions are major. Variance of Cancer/Tissue-specific Enhancers > Promoters
+
+Phase separation drives aberrant chromatin looping and cancer development : IDR, FG within NUP98-HOXA9, cancer acquiring mutation to establish oncogenic TF condensates via phase separation. Ewing's sarcoma. IDRs in chimeric TFs drive oncogenesis.
+
 Chromatin extrusion explains key features of loop and domain formation in wild-type and engineered genomes : a fractal globule => tension globule + CTCF and cohesin interphase. 
 
 A pathway for mitotic chromosome formation : condensin I (scaffold) and II (looper) compact model 
