@@ -5,6 +5,12 @@ Deep convolutional neural networks (CNNs) achieve the current state of the art a
 - Sequential regulatory activity prediction across chromosomes with convolutional neural networks
 - Predicting mRNA abundance directly from genomic sequence using deep convolutional neural networks
 - Effective gene expression prediction from sequence by integrating long-range interactions
+- DeepSTARR predicts enhancer activity from DNA sequence and enables the de novo design of synthetic enhancers 
+- A systematic evaluation of Hi-C data enhancement methods for enhancing PLAC-seq and HiChIP data
+
+Identifying synergistic high-order 3D chromatin conformations from genome-scale nanopore concatemer sequencing : concatemer network. Pore-c, Association Rule mining
+
+Identification of significant chromatin contacts from HiChIP data by FitHiChIP
 
 https://kipoi.org/:  It currently contains 2199 different models, covering canonical predictive tasks in transcriptional and post-transcriptional gene regulation.
 
