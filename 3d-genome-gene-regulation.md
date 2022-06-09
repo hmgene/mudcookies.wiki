@@ -1,3 +1,7 @@
+Chromatin extrusion explains key features of loop and domain formation in wild-type and engineered genomes : a fractal globule => tension globule + CTCF and cohesin interphase. 
+
+A pathway for mitotic chromosome formation : condensin I (scaffold) and II (looper) compact model 
+
 Mechanistic modeling of chromatin folding to understand function : bridge-induced vs loop extrusion attraction models https://www.nature.com/articles/s41592-020-0852-6
 
 
