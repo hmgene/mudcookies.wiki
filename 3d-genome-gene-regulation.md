@@ -1,3 +1,6 @@
+Dynamics of CTCF- and cohesin-mediated chromatin looping revealed by live-cell imaging : cohesin distance model, Bayesian
+
+
 ## bioinformatics
 Deep convolutional neural networks (CNNs) achieve the current state of the art at predicting gene expression from DNA sequences for the human and mouse genomes
 - Deep learning sequence-based ab initio prediction of variant effects on expression and disease risk
