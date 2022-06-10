@@ -1,4 +1,8 @@
-4D nucleome modeling : Fig.1 data-driven modeling (collection, representation, model building, model analysis ), Table 1. summary of scoring 
+4D nucleome modeling : 
+
+Differential cofactor dependencies define distinct types of human enhancers : fig.2.e TP53(independent of BRD4 vs JUN (P300-dependent)
+
+Restraint-based three-dimensional modeling of genomes and genomic domains : Fig.1 data-driven modeling (collection, representation, model building, model analysis ), Table 1. summary of scoring 
 
 De novo prediction of human chromosome structures: Epigenetic marking patterns encode genome architecture : entropy model 
 
