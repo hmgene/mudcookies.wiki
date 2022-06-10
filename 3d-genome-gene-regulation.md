@@ -1,4 +1,4 @@
-4D nucleome modeling : Fig.1 data-driven modeling (collection, representation, model building, model analysis )
+4D nucleome modeling : Fig.1 data-driven modeling (collection, representation, model building, model analysis ), Table 1. summary of scoring 
 
 De novo prediction of human chromosome structures: Epigenetic marking patterns encode genome architecture : entropy model 
 
