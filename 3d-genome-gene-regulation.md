@@ -1,3 +1,5 @@
+De novo prediction of human chromosome structures: Epigenetic marking patterns encode genome architecture : entropy model 
+
 Dynamics of CTCF- and cohesin-mediated chromatin looping revealed by live-cell imaging : cohesin distance model, Bayesian
 
 
