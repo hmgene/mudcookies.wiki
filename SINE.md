@@ -1,3 +1,6 @@
+Transposable elements contribute to cell and species-specific chromatin looping and gene regulation in mammalian genomes
+https://www.nature.com/articles/s41467-020-15520-5
+
 Horizontal transfer and evolution of transposable elements in vertebrates
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7070016/
 
