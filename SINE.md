@@ -1,3 +1,9 @@
+Horizontal transfer and evolution of transposable elements in vertebrates
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7070016/
+
+Rare horizontal transmission does not hide long-term inheritance of SINE highly conserved domains in the metazoan evolution : evolution model
+https://pubmed.ncbi.nlm.nih.gov/29491954/
+
 Origin and evolution of SINEs in eukaryotic genomes
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3242629/
 
