@@ -1,3 +1,6 @@
+New Ther1-derived SINE Squam3 in scaled reptiles
+https://mobilednajournal.biomedcentral.com/articles/10.1186/s13100-021-00238-y
+
 The Mobilome of Reptiles: Evolution, Structure, and Function
 The mobilome of archosaurs
 https://www.karger.com/Article/Fulltext/496416
