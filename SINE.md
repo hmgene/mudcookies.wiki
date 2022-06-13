@@ -1,3 +1,12 @@
+
+
+Sequencing three crocodilian genomes to illuminate the evolution of archosaurs and amniotes
+MITEs, ancient SUINEs 23% of the alligator and 27% of the crocodile (50% human)
+https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-1-415
+
+Alu elements: know the SINEs
+https://genomebiology.biomedcentral.com/articles/10.1186/gb-2011-12-12-236
+
 New Ther1-derived SINE Squam3 in scaled reptiles
 https://mobilednajournal.biomedcentral.com/articles/10.1186/s13100-021-00238-y
 
