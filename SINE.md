@@ -25,6 +25,8 @@ Rare horizontal transmission does not hide long-term inheritance of SINE highly 
 https://pubmed.ncbi.nlm.nih.gov/29491954/
 
 Origin and evolution of SINEs in eukaryotic genomes
+Ther-1 (vertebrates), B1 (rodents), CAN (carnivores)
+Monomeric/Dimeric/Trimeric SINES : tRNA, 7SL RNA, 5SL RNA
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3242629/
 
 SINEBase : 
