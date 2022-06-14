@@ -1,4 +1,6 @@
-
+Mammalian transposable elements and their impacts on genome evolution
+1/3 are TEs (LINEs and SINES), horizontal TEs among lineages is rare. 
+TEs in defense mechanisms has led to an evolution
 
 Sequencing three crocodilian genomes to illuminate the evolution of archosaurs and amniotes
 MITEs, ancient SINEs 23% of the alligator and 27% of the crocodile (50% human)
@@ -28,6 +30,9 @@ Origin and evolution of SINEs in eukaryotic genomes
 Ther-1 (vertebrates), B1 (rodents), CAN (carnivores)
 Monomeric/Dimeric/Trimeric SINES : tRNA, 7SL RNA, 5SL RNA
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3242629/
+
+RepeatProfiler: A pipeline for visualization and comparative analysis of repetitive DNA profiles
+https://onlinelibrary.wiley.com/doi/10.1111/1755-0998.13305
 
 SINEBase : 
 https://sines.eimb.ru/
