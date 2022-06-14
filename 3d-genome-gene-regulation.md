@@ -1,4 +1,6 @@
-4D nucleome modeling : 
+4D nucleome modeling : not involve merely an improvement of our computational and experimental techniques, but also a restructuring of the community itself. 
+
+Transcriptional activation during cell reprogramming correlates with the formation of 3D open chromatin hubs
 
 Differential cofactor dependencies define distinct types of human enhancers : fig.2.e TP53(independent of BRD4 vs JUN (P300-dependent)
 
