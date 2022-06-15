@@ -1,3 +1,6 @@
+Multiscale and integrative single-cell Hi-C analysis with Higashi
+https://www.nature.com/articles/s41587-021-01034-y
+
 4D nucleome modeling : not involve merely an improvement of our computational and experimental techniques, but also a restructuring of the community itself. 
 
 Transcriptional activation during cell reprogramming correlates with the formation of 3D open chromatin hubs
