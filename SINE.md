@@ -1,3 +1,11 @@
+de brujn :
+algorithm and explanation: https://towardsdatascience.com/genome-assembly-using-de-bruijn-graphs-69570efcc270
+
+
+RepeatModeler2
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7196820/
+https://github.com/Dfam-consortium/RepeatModeler
+
 A Field Guide to Eukaryotic Transposable Elements
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8293684/
 
