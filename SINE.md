@@ -1,3 +1,21 @@
+| name | description | link |
+| RepDenovo | K-mer-based TE assembly |  [article](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0150719) |
+
+https://opencommons.uconn.edu/dissertations/1475/
+
+https://github.com/simoncchu/REPdenovo
+
+ 
+
+https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-020-03779-w
+
+https://github.com/bioinfomaticsCSU/RepAHR
+
+ 
+
+https://dl.acm.org/doi/10.1145/974614.974643
+
+
 de brujn :
 algorithm and explanation: https://towardsdatascience.com/genome-assembly-using-de-bruijn-graphs-69570efcc270
 
