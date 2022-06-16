@@ -1,28 +1,25 @@
 | name | description | link |
-| RepDenovo | K-mer-based TE assembly |  [article](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0150719) |
+| - | - | - |
+| RepDenovo | K-mer-based TE assembly |  [article](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0150719) [dissertation](https://opencommons.uconn.edu/dissertations/1475/) [github](https://github.com/simoncchu/REPdenovo) |
+| RepAHR | K-mer-based TE assembly, argue it outperforms RepARK and RepDenovo | 
+| RepeatModeler2 | More comprelhensive .. | [article ](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7196820/ )
+[github ](https://github.com/Dfam-consortium/RepeatModeler) |
 
-https://opencommons.uconn.edu/dissertations/1475/
 
-https://github.com/simoncchu/REPdenovo
 
- 
 
-https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-020-03779-w
-
-https://github.com/bioinfomaticsCSU/RepAHR
 
  
 
-https://dl.acm.org/doi/10.1145/974614.974643
+[article](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-020-03779-w )
+[github](https://github.com/bioinfomaticsCSU/RepAHR )
 
+ 
+### de brujn :
+De novo Repeat Classification and Fragment Assembly https://dl.acm.org/doi/10.1145/974614.974643
 
-de brujn :
 algorithm and explanation: https://towardsdatascience.com/genome-assembly-using-de-bruijn-graphs-69570efcc270
 
-
-RepeatModeler2
-https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7196820/
-https://github.com/Dfam-consortium/RepeatModeler
 
 A Field Guide to Eukaryotic Transposable Elements
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8293684/
