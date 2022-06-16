@@ -1,3 +1,6 @@
+Stem cells and lung regeneration
+proximodisatal 
+
 Because of their fast assembly into dynamic but stable nanostructures and their gelation propensity64, these biocompatible amphiphilic conjugates have been studied extensively for various medical applications, including tissue regeneration65 (VEGF->peptide->BMP-2) and wound healing66. Besides extracellular applications, their potential for intracellular structure formation and gelation has been used for enzyme-responsive and pH-responsive self-assembly inside cancer cells67,68.
 https://www.nature.com/articles/s41570-022-00373-x?utm_source=facebook&utm_medium=social&utm_content=organic&utm_campaign=CONR_JRNLS_AWA1_GL_SCON_SMEDA_NATUREPORTFOLIO&fbclid=IwAR3Nct9EnKPAEYfz5VTvhC3hxSCefDmCADx2OjD-4uHFuW9DMpGE3UW8gg4
 
