@@ -4,7 +4,12 @@
 | RepDenovo | K-mer-based TE assembly |  [article](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0150719) [dissertation](https://opencommons.uconn.edu/dissertations/1475/) [github](https://github.com/simoncchu/REPdenovo) |
 | RepAHR | K-mer-based TE assembly, argue it outperforms RepARK and RepDenovo | [article](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-020-03779-w ) [github](https://github.com/bioinfomaticsCSU/RepAHR ) | 
 | RepeatModeler2 | More comprelhensive .. | [article ](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7196820/ ) [github ](https://github.com/Dfam-consortium/RepeatModeler) |
+| NearTrans | DEG + TEs | - |
+| TEffectR | DEG + TEs | - |
 
+### Evolution Models
+Genomic approaches to trace the history of human brain evolution with an emerging opportunity for transposon profiling of ancient humans
+ There are two major classes of TEs: DNA transposons, which mobilize in the genome through a non-RNA-mediated cut-and-paste mechanism, and retrotransposons, which mobilize through RNA-mediated copy-and-paste mechanisms. Among retrotransposons, there are long terminal repeat (LTR) retrotransposon families, including endogenous retrovirus (ERVs), and non-LTR retrotransposon families. We mainly focus on the latter, specifically LINE-1s (L1s), Alus, and SVAs (SINE-VNTR-Alus) that generate de novo copies at the rate of ~ 1/104 births, ~ 1/29 births, and ~ 1/192 births in human germlines, respectively. ERV and L1 are highly expressed early in development and have undergone exaptation to regulate the expression of lncRNA and host genes, influencing blastocyst development, stem cell pluripotency, and antiviral resistance. Tools such as NearTrans [[96](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8525043/#CR96)] and TEffectR [[97](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8525043/#CR97)] have been developed to identify differentially expressed TEs and associate them with differentially expressed genes (DEGs) or nearby genes, respectively in the context of cancer, and the methods can be potentially repurposed to identify candidate regulatory TEs in the context of evolution.
  
 ### de brujn :
 De novo Repeat Classification and Fragment Assembly https://dl.acm.org/doi/10.1145/974614.974643
