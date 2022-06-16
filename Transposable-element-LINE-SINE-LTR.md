@@ -1,15 +1,9 @@
+### Tools
 | name | description | link |
 | - | - | - |
 | RepDenovo | K-mer-based TE assembly |  [article](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0150719) [dissertation](https://opencommons.uconn.edu/dissertations/1475/) [github](https://github.com/simoncchu/REPdenovo) |
 | RepAHR | K-mer-based TE assembly, argue it outperforms RepARK and RepDenovo | [article](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-020-03779-w ) [github](https://github.com/bioinfomaticsCSU/RepAHR ) | 
 | RepeatModeler2 | More comprelhensive .. | [article ](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7196820/ ) [github ](https://github.com/Dfam-consortium/RepeatModeler) |
-
-
-
-
-
- 
-
 
  
 ### de brujn :
