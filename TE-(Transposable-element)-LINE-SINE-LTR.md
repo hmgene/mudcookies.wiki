@@ -20,7 +20,9 @@ De novo Repeat Classification and Fragment Assembly https://dl.acm.org/doi/10.11
 
 algorithm and explanation: https://towardsdatascience.com/genome-assembly-using-de-bruijn-graphs-69570efcc270
 
+SPAdes: A New Genome Assembly Algorithm and Its Applications to Single-Cell Sequencing https://www.liebertpub.com/doi/full/10.1089/cmb.2012.0021
 
+## 
 A Field Guide to Eukaryotic Transposable Elements
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8293684/
 
