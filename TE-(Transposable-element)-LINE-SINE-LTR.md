@@ -6,6 +6,7 @@
 | RepeatModeler2 | More comprelhensive .. | [article ](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7196820/ ) [github ](https://github.com/Dfam-consortium/RepeatModeler) |
 | NearTrans | DEG + TEs | - |
 | TEffectR | DEG + TEs | - |
+| SPAdes | A New Genome Assembly Algorithm and Its Applications to Single-Cell Sequencing | [article](https://www.liebertpub.com/doi/full/10.1089/cmb.2012.0021) | 
 
 ### Evolution Models
 Genomic approaches to trace the history of human brain evolution with an emerging opportunity for transposon profiling of ancient humans
