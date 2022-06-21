@@ -109,6 +109,8 @@ ABC model :
 ABC_score = A_e x C_e,g / sum( A_e x C_eg ) for all e
 `
 
+### normalization
+- https://experiments.springernature.com/articles/10.1007/978-1-0716-1390-0_1
 
 MYC - enhancer docking :
 https://www.sciencedirect.com/science/article/pii/S2211124718304017?via%3Dihub#fig1
