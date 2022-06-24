@@ -6,6 +6,8 @@ Octamer energy model
 ## Pol2
 Structural insights into nuclear transcription by eukaryotic DNA-dependent RNA polymerases
 
+Transcription shapes genome-wide histone acetylation patterns 
+>histone acetylation is a consequence of RNAPII promoting both the recruitment and activity of histone acetyltransferases.
 
 ##
 Enhancer reprogramming promotes pancreatic cancer metastasis
