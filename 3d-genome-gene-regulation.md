@@ -1,3 +1,7 @@
+## Acetylation 
+Now open: Evolving insights to the roles of lysine acetylation in chromatin organization and function  
+review
+
 ## nucleosome occupancy
 Sequence-based prediction of single nucleosome positioning and genome-wide nucleosome occupancy
 https://www.pnas.org/doi/10.1073/pnas.1205659109
