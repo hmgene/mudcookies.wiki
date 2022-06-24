@@ -1,6 +1,7 @@
 ## Acetylation 
 Now open: Evolving insights to the roles of lysine acetylation in chromatin organization and function  
-review
+>H3K4me3 and H3K9ac serve as markers for genes that have been transcribed rather than as drivers of transcription per se ([Howe et al., 2017](https://www.sciencedirect.com/science/article/pii/S1097276521010662?via%3Dihub#bib41)).
+>review
 
 ## nucleosome occupancy
 Sequence-based prediction of single nucleosome positioning and genome-wide nucleosome occupancy
