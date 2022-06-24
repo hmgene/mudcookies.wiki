@@ -1,3 +1,8 @@
+## nucleosome occupancy
+Sequence-based prediction of single nucleosome positioning and genome-wide nucleosome occupancy
+https://www.pnas.org/doi/10.1073/pnas.1205659109
+Octamer energy model 
+
 ## Pol2
 Structural insights into nuclear transcription by eukaryotic DNA-dependent RNA polymerases
 
