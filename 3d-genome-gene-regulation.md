@@ -5,6 +5,10 @@ Octamer energy model
 
 ## Pol2
 Structural insights into nuclear transcription by eukaryotic DNA-dependent RNA polymerases  
+broad vs peak promoter in housekeeping vs cell-specific 
+
+Tight associations between transcription promoter type and epigenetic variation in histone positioning and modification
+broad promoters histones were highly distributed and aligned in an orderly fashion (H3K9ac).
 
 Transcription shapes genome-wide histone acetylation patterns 
     histone acetylation is a consequence of RNAPII promoting both the recruitment and activity of histone acetyltransferases.
