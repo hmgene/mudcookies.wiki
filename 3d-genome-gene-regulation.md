@@ -1,7 +1,7 @@
-## Acetylation 
+## Acetylation & Pol2
 Now open: Evolving insights to the roles of lysine acetylation in chromatin organization and function  
 >H3K4me3 and H3K9ac serve as markers for genes that have been transcribed rather than as drivers of transcription per se ([Howe et al., 2017](https://www.sciencedirect.com/science/article/pii/S1097276521010662?via%3Dihub#bib41)).
->review
+>maintenance of histone acetylation patterns at already active genes requires ongoing transcription. However, these studies do not address how histone acetylation at inactive, repressed genes enhances Pol II recruitment and [transcription activation](https://www.sciencedirect.com/topics/biochemistry-genetics-and-molecular-biology/transcription-initiation).
 
 ## nucleosome occupancy
 Sequence-based prediction of single nucleosome positioning and genome-wide nucleosome occupancy
