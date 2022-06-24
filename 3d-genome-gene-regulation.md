@@ -5,6 +5,7 @@ Now open: Evolving insights to the roles of lysine acetylation in chromatin orga
 >YEATS2 is amplified in non-small-cell lung cancer (NSCLC), contributing to tumorigenic transcription programs ([Mi et al., 2017](https://www.sciencedirect.com/science/article/pii/S1097276521010662?via%3Dihub#bib75)).
 >residence time of Pol II was clearly influenced by [transcription elongation](https://www.sciencedirect.com/topics/biochemistry-genetics-and-molecular-biology/transcription-elongation) and H3K4me levels.
 >SIRT6 (sirtuin 6) deacetylase interacts with Pol II and inhibits the release of the [negative elongation factor](https://www.sciencedirect.com/topics/biochemistry-genetics-and-molecular-biology/negative-elongation-factor) (NELF), thereby stabilizing Pol II pausing near promoters in mESCs
+>p300/CBP (CREB binding protein) and H3K27ac at enhancers are key to the regulation of transcriptional bursting in various cellular contexts
 
 ## nucleosome occupancy
 Sequence-based prediction of single nucleosome positioning and genome-wide nucleosome occupancy
