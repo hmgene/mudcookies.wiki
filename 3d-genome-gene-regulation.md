@@ -7,6 +7,7 @@ Now open: Evolving insights to the roles of lysine acetylation in chromatin orga
 >SIRT6 (sirtuin 6) deacetylase interacts with Pol II and inhibits the release of the [negative elongation factor](https://www.sciencedirect.com/topics/biochemistry-genetics-and-molecular-biology/negative-elongation-factor) (NELF), thereby stabilizing Pol II pausing near promoters in mESCs
 >p300/CBP (CREB binding protein) and H3K27ac at enhancers are key to the regulation of transcriptional bursting in various cellular contexts
 >promoter-enhancer interaction enhances PIC assembly, release of paused Pol2, tuning of Pol2 burst duration
+>[HDAC3](https://www.sciencedirect.com/topics/biochemistry-genetics-and-molecular-biology/hdac3), as part of NCOR/SMRT (nuclear receptor corepressor/silencing mediator for [retinoid](https://www.sciencedirect.com/topics/biochemistry-genetics-and-molecular-biology/retinoid) and thyroid receptor) co-repressor complexes, antagonizes p300/CBP function in multiple myeloma cell lines ([Hogg et al., 2021](https://www.sciencedirect.com/science/article/pii/S1097276521010662?via%3Dihub#bib40))
 
 ## nucleosome occupancy
 Sequence-based prediction of single nucleosome positioning and genome-wide nucleosome occupancy
