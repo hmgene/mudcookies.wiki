@@ -4,3 +4,8 @@ PBRM1 mutation and preliminary response to immune checkpoint blockade treatment 
 
 3D chromatin architecture and transcription regulation in cancer
 > E-P dysregulation 
+
+Merging Established Mechanisms with New Insights: Condensates, Hubs, and the Regulation of RNA Polymerase II Transcription
+> many mechanistic aspects align with more conventional models, and whether phase separation per se regulates pol II activity in cells remains controversial
+
+Core transcriptional regulatory circuitries in cancer
