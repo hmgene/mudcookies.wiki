@@ -1,3 +1,8 @@
+Improved methods for RNAseq-based alternative splicing analysis (Scientific Reports 2021)
+> predict the protein-level effect of splice alterations
+> outlier detection algorithm
+> beta binomial 
+
 Review of Precision Cancer Medicine: Evolution of the Treatment Paradigm
 
 PBRM1 mutation and preliminary response to immune checkpoint blockade treatment in non-small cell lung cancer
