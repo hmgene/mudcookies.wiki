@@ -1,3 +1,11 @@
+## Deep learning
+Train Pr(ChIP|RNA) with GAN 
+> 
+
+3D modeling and rendering of chromatin
+> Contact matrix => geometric format => rendered image
+> 
+
 ## Acetylation & Pol2
 Now open: Evolving insights to the roles of lysine acetylation in chromatin organization and function  
 >H3K4me3 and H3K9ac serve as markers for genes that have been transcribed rather than as drivers of transcription per se ([Howe et al., 2017](https://www.sciencedirect.com/science/article/pii/S1097276521010662?via%3Dihub#bib41)).
