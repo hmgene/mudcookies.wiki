@@ -1,3 +1,6 @@
+Dynamics and Spatial Genomics of the Nascent Transcriptome by Intron seqFISH
+> distance between nascent RNAs and gene loci  
+
 ## Deep learning
 Train Pr(ChIP|RNA) with GAN 
 > 
