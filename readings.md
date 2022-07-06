@@ -1,3 +1,7 @@
+Modeling population size independent tissue epigenomes by ChIL-seq with single thin sections
+>  using a statistical model of RNA polymerase II distribution on gene loci
+
+
 Improved methods for RNAseq-based alternative splicing analysis (Scientific Reports 2021)
 > predict the protein-level effect of splice alterations
 > outlier detection algorithm
