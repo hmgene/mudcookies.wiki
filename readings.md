@@ -9,8 +9,8 @@ Therapy-induced evolution of human lung cancer revealed by single-cell RNA seque
 >HMGB1, LGALS3 and CD48 have expressed in almost all cancer types with significantly higher expressions in average. This suggests they have the universal roles in clinical cancer immunotherapies. While in contrast, the expression of several widely-used checkpoints (such as LAG3, PDCD1 and TIGIT) exhibited dynamic variation characteristics across different samples or cancer types. This might demonstrate the inconsistent responses of patients in immunotherapy by using these molecules
 
 Modeling population size independent tissue epigenomes by ChIL-seq with single thin sections
->  using a statistical model of RNA polymerase II distribution on gene loci
-
+> using a statistical model of RNA polymerase II distribution on gene loci
+> issue‐specific enhancers
 
 Improved methods for RNAseq-based alternative splicing analysis (Scientific Reports 2021)
 > predict the protein-level effect of splice alterations
