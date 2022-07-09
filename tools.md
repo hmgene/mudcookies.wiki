@@ -1,3 +1,7 @@
+## RNA-seq 
+https://github.com/gagneurlab/drop
+> aberrant mono-alleic, splicing, variant, expression calling 
+
 ## collections
 bioinformatic workbook https://bioinformaticsworkbook.org/
 
