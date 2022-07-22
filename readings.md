@@ -1,3 +1,5 @@
+EMT or apoptosis: a decision for TGF-β
+
 Komarnitsky P (2000) Different phosphorylated forms of RNA polymerase II and associated mRNA processing factors during transcription. Genes Dev 14: 2452–2460 [[PMC free article](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC316976/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/11018013)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Genes+Dev&title=Different+phosphorylated+forms+of+RNA+polymerase+II+and+associated+mRNA+processing+factors+during+transcription&volume=14&publication_year=2000&pages=2452-2460&pmid=11018013&)]
 
 
