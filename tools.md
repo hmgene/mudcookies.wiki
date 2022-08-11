@@ -1,3 +1,7 @@
+## genome browser
+Comparative Genome Viewer (CGV), 
+https://ncbiinsights.ncbi.nlm.nih.gov/2022/07/05/cgv-beta-release/?utm_source=ncbi_facebook&utm_medium=referral&utm_campaign=cgv-beta-20220808
+
 ## RNA-seq 
 https://github.com/gagneurlab/drop
 > aberrant mono-alleic, splicing, variant, expression calling 
