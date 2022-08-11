@@ -1,3 +1,7 @@
+Immune cells use hunger hormones to aid healing
+> Ghrelin, which is produced at sites such as the stomach, drives hunger. The cessation of hunger after food intake (satiety) is moderated by leptin, which is made by fat cells called adipocytes found beneath the skin. the local production of ghrelin from monocytes is a reparative signal is a valuable contribution to the field. immunometabolic mediators
+
+
 Stem cells and lung regeneration
 proximodisatal 
 
