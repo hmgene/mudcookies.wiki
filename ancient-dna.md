@@ -1,3 +1,7 @@
+## repeat annotation
+Deep landscape update of dispersed and tandem repeats in the genome model of the red jungle fowl, Gallus gallus, using a series of de novo investigating tools
+- REPET ?
+
 https://www.nationalgeographic.com/science/article/hints-of-dna-discovered-in-a-dinosaur-fossil
 
 
