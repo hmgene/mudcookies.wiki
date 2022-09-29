@@ -1,0 +1,1 @@
+$2.00/Gb, which yields a roughly $200 human genome (including the clustering, the sequencing and the primary and secondary analysis.) https://www.genengnews.com/companies/illumina/illumina-reveals-new-high-throughput-instrument-novaseq-x/
