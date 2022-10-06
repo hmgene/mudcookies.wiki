@@ -3,6 +3,8 @@ Nature2022, Differential cofactor dependencies define distinct types of human en
 https://pubmed.ncbi.nlm.nih.gov/35650434/
 > Similarly, BRD4 was not required for the transcription of genes that bear CCAAT boxes and a TATA bo
 
+NatComm2018, Kellis, High-resolution genome-wide functional dissection of transcriptional regulatory regions and nucleotides in human
+> HiDRA (High-resolution Dissection of Regulatory Activity)
 
 
 ## CRISPR mutagenesis
