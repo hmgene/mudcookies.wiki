@@ -6,6 +6,12 @@ https://pubmed.ncbi.nlm.nih.gov/35650434/, https://www.imp.ac.at/groups/alexande
 NatComm2018, Kellis, High-resolution genome-wide functional dissection of transcriptional regulatory regions and nucleotides in human
 > HiDRA (High-resolution Dissection of Regulatory Activity)
 
+NatGenetics2022, Long-range phasing of dynamic, tissue-specific and allele-specific regulatory elements
+https://www.nature.com/articles/s41588-022-01188-8
+> Structural variance
+> H19 parental imprinting (F:met, M:not-met), CTCF barrier -| IGF2
+> 
+
 
 ## CRISPR mutagenesis
 Discovery of cancer drug targets by CRISPR-Cas9 screening of protein domains
