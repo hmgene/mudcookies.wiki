@@ -1,6 +1,6 @@
 ## new readings
 Nature2022, Differential cofactor dependencies define distinct types of human enhancers
-https://pubmed.ncbi.nlm.nih.gov/35650434/
+https://pubmed.ncbi.nlm.nih.gov/35650434/, https://www.imp.ac.at/groups/alexander-stark/publications/
 > Similarly, BRD4 was not required for the transcription of genes that bear CCAAT boxes and a TATA bo
 
 NatComm2018, Kellis, High-resolution genome-wide functional dissection of transcriptional regulatory regions and nucleotides in human
