@@ -1,3 +1,10 @@
+## new readings
+Nature2022, Differential cofactor dependencies define distinct types of human enhancers
+https://pubmed.ncbi.nlm.nih.gov/35650434/
+> Similarly, BRD4 was not required for the transcription of genes that bear CCAAT boxes and a TATA bo
+
+
+
 ## CRISPR mutagenesis
 Discovery of cancer drug targets by CRISPR-Cas9 screening of protein domains
 
