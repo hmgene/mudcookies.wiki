@@ -1,4 +1,11 @@
 ## new readings
+CSC2016, Young, 3D chromosome regulatory landscape of human pluripotent cells
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4848748/
+> insulator neighborhood, TAD seperation
+> e-p, p-p
+
+De novo identification of essential protein domains from CRISPR-Cas9 tiling-sgRNA knockout screens
+
 Nature2022, Differential cofactor dependencies define distinct types of human enhancers
 https://pubmed.ncbi.nlm.nih.gov/35650434/, https://www.imp.ac.at/groups/alexander-stark/publications/
 > Similarly, BRD4 was not required for the transcription of genes that bear CCAAT boxes and a TATA bo
