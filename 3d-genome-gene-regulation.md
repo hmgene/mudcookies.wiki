@@ -7,7 +7,8 @@ Nature2019Stark, Transcriptional cofactors display specificity for distinct type
 > Distinct compatibilities between COFs and promoters can explain how different enhancers specifically activate distinct sets of genes[9](https://www.nature.com/articles/s41586-019-1210-7#ref-CR9), alternative promoters within the same genes, and distinct transcription start sites within the same promoter[13](https://www.nature.com/articles/s41586-019-1210-7#ref-CR13).
 > high-throughput promoter-activity assay, self-transcribing active core promoter-sequencing (STAP-seq)[14](https://www.nature.com/articles/s41586-019-1210-7#ref-CR14),
 
-
+Nature2017Stark, Resolving systematic errors in widely used enhancer activity assays in human cells
+> (i) the bacterial plasmid origin of replication (ORI) functions as a conflicting core promoter and (ii) a type I interferon (IFN-I) response is activated. These cause confounding false positives and negatives in luciferase assays and STARR-seq screens. We overcome both problems by employing the ORI as core promoter and by inhibiting two IFN-I-inducing kinases, enabling genome-wide STARR-seq screens in human cells
 
 ## new readings
 CSC2016, Young, 3D chromosome regulatory landscape of human pluripotent cells
