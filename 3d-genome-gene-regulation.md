@@ -1,3 +1,6 @@
+Nat2022Stark,Differential cofactor dependencies define distinct types of human enhancers
+> canonical Mediator[7](https://www.nature.com/articles/s41586-022-04779-x#ref-CR7) seemed dispensable for P53-responsive enhancers, and MED14-depleted cells induced endogenous P53 target genes. Similarly, BRD4 was not required for the transcription of genes that bear CCAAT boxes and a TATA box (including histone genes and LTR12 retrotransposons) or for the induction of heat-shock genes.
+
 NatComm2018Kellis,High-resolution genome-wide functional dissection of transcriptional regulatory regions and nucleotides in human
 > HiDRA (High-resolution Dissection of Regulatory Activity), ATAC-STARR-seq
 > both enhancers and promoters have high DNA accessibility and low H3K27me3, but distal enhancers show relatively higher H3K27ac and H3K4me1 while promoters show relatively higher H3K9ac and H3K4me3[8](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6300699/#CR8),[9](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6300699/#CR9). 
