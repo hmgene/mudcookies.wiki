@@ -1,5 +1,6 @@
 Nature2019Stark, Transcriptional cofactors display specificity for distinct types of core promoters
 > Distinct compatibilities between COFs and promoters can explain how different enhancers specifically activate distinct sets of genes[9](https://www.nature.com/articles/s41586-019-1210-7#ref-CR9), alternative promoters within the same genes, and distinct transcription start sites within the same promoter[13](https://www.nature.com/articles/s41586-019-1210-7#ref-CR13).
+> high-throughput promoter-activity assay, self-transcribing active core promoter-sequencing (STAP-seq)[14](https://www.nature.com/articles/s41586-019-1210-7#ref-CR14),
 
 
 
