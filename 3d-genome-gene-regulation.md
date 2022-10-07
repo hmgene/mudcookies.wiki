@@ -1,3 +1,7 @@
+NatComm2018Kellis,High-resolution genome-wide functional dissection of transcriptional regulatory regions and nucleotides in human
+> HiDRA (High-resolution Dissection of Regulatory Activity), ATAC-STARR-seq
+>both enhancers and promoters have high DNA accessibility and low H3K27me3, but distal enhancers show relatively higher H3K27ac and H3K4me1 while promoters show relatively higher H3K9ac and H3K4me3[8](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6300699/#CR8),[9](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6300699/#CR9).
+
 Nature2019Stark, Transcriptional cofactors display specificity for distinct types of core promoters
 > Distinct compatibilities between COFs and promoters can explain how different enhancers specifically activate distinct sets of genes[9](https://www.nature.com/articles/s41586-019-1210-7#ref-CR9), alternative promoters within the same genes, and distinct transcription start sites within the same promoter[13](https://www.nature.com/articles/s41586-019-1210-7#ref-CR13).
 > high-throughput promoter-activity assay, self-transcribing active core promoter-sequencing (STAP-seq)[14](https://www.nature.com/articles/s41586-019-1210-7#ref-CR14),
@@ -11,7 +15,7 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4848748/
 > e-p, p-p
 
 ## experiments - active enhancer assays
-- HiDRA (High-resolution Dissection of Regulatory Activity) : Kellis,NatComm2018,High-resolution genome-wide functional dissection of transcriptional regulatory regions and nucleotides in human
+
 
 
 De novo identification of essential protein domains from CRISPR-Cas9 tiling-sgRNA knockout screens
