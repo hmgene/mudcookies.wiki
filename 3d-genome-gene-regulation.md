@@ -1,3 +1,8 @@
+Nature2019Stark, Transcriptional cofactors display specificity for distinct types of core promoters
+> Distinct compatibilities between COFs and promoters can explain how different enhancers specifically activate distinct sets of genes[9](https://www.nature.com/articles/s41586-019-1210-7#ref-CR9), alternative promoters within the same genes, and distinct transcription start sites within the same promoter[13](https://www.nature.com/articles/s41586-019-1210-7#ref-CR13).
+
+
+
 ## new readings
 CSC2016, Young, 3D chromosome regulatory landscape of human pluripotent cells
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4848748/
