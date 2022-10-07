@@ -4,16 +4,15 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4848748/
 > insulator neighborhood, TAD seperation
 > e-p, p-p
 
-http://compbio.mit.edu/ChromHMM/
+## experiments - active enhancer assays
+- HiDRA (High-resolution Dissection of Regulatory Activity) : Kellis,NatComm2018,High-resolution genome-wide functional dissection of transcriptional regulatory regions and nucleotides in human
+
 
 De novo identification of essential protein domains from CRISPR-Cas9 tiling-sgRNA knockout screens
 
 Nature2022, Differential cofactor dependencies define distinct types of human enhancers
 https://pubmed.ncbi.nlm.nih.gov/35650434/, https://www.imp.ac.at/groups/alexander-stark/publications/
 > Similarly, BRD4 was not required for the transcription of genes that bear CCAAT boxes and a TATA bo
-
-NatComm2018, Kellis, High-resolution genome-wide functional dissection of transcriptional regulatory regions and nucleotides in human
-> HiDRA (High-resolution Dissection of Regulatory Activity)
 
 NatGenetics2022, Long-range phasing of dynamic, tissue-specific and allele-specific regulatory elements
 https://www.nature.com/articles/s41588-022-01188-8
@@ -97,7 +96,8 @@ Deep convolutional neural networks (CNNs) achieve the current state of the art a
 - Predicting mRNA abundance directly from genomic sequence using deep convolutional neural networks
 - Effective gene expression prediction from sequence by integrating long-range interactions
 - DeepSTARR predicts enhancer activity from DNA sequence and enables the de novo design of synthetic enhancers 
-- A systematic evaluation of Hi-C data enhancement methods for enhancing PLAC-seq and HiChIP data
+- A systematic evaluation of Hi-C data enhancement methods for enhancing PLAC-seq and HiChIP dataJ
+- Sequence training : http://compbio.mit.edu/ChromHMM/
 
 Identifying synergistic high-order 3D chromatin conformations from genome-scale nanopore concatemer sequencing : concatemer network. Pore-c, Association Rule mining
 
