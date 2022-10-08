@@ -1,3 +1,6 @@
+NatComm2021, Multiple roles of H2A.Z in regulating promoter chromatin architecture in human cells
+> despite nucleosomes displaying a similar level of occupancy in promoters, they exhibited differential sensitivity to MNase digestion[28](https://www.nature.com/articles/s41467-021-22688-x#ref-CR28),[29](https://www.nature.com/articles/s41467-021-22688-x#ref-CR29),[30](https://www.nature.com/articles/s41467-021-22688-x#ref-CR30). Combined with a more recent study[23](https://www.nature.com/articles/s41467-021-22688-x#ref-CR23), the emerging view is that high nucleosome occupancy does not necessarily exclude high accessibility.
+
 CSC2016Young, 3D chromosome regulatory landscape of human pluripotent cells
 > CTCF-CTCF=>TAD
 
