@@ -1,0 +1,2 @@
+Multiple roles of H2A.Z in regulating promoter chromatin architecture in human cells
+> Chromatin accessibility of a promoter is fundamental in regulating transcriptional activity. The histone variant H2A.Z has been shown to contribute to this regulation, but its role has remained poorly understood.
