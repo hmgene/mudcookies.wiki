@@ -1,3 +1,9 @@
+## core transcriptional regulatory circuitry (CRC)
+Core transcriptional regulatory circuitries in cancer
+> Key features of CRC include (1) self-regulated expression of each core TF, (2) direct regulation among core factors, and (3) feed-forward transcriptional control.
+> Lin et al. [[26](https://www.nature.com/articles/s41388-020-01459-w#ref-CR26)] developed a “Coltron” python package (https://pypi.org/project/coltron), which quantified degree of inward (IN) and outward (OUT) regulation of SE-regulated TFs (NODEs) across putative nucleosome-free regions (NFRs) of their constituent enhancers.
+
+
 NatComm2021, Multiple roles of H2A.Z in regulating promoter chromatin architecture in human cells
 > despite nucleosomes displaying a similar level of occupancy in promoters, they exhibited differential sensitivity to MNase digestion[28](https://www.nature.com/articles/s41467-021-22688-x#ref-CR28),[29](https://www.nature.com/articles/s41467-021-22688-x#ref-CR29),[30](https://www.nature.com/articles/s41467-021-22688-x#ref-CR30). Combined with a more recent study[23](https://www.nature.com/articles/s41467-021-22688-x#ref-CR23), the emerging view is that high nucleosome occupancy does not necessarily exclude high accessibility.
 
