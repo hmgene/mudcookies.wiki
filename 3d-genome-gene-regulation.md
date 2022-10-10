@@ -1,4 +1,7 @@
 ## core transcriptional regulatory circuitry (CRC)
+### call SE
+cloudROSE https://www.sciencedirect.com/science/article/pii/S221501612030385X
+
 Core transcriptional regulatory circuitries in cancer
 > Key features of CRC include (1) self-regulated expression of each core TF, (2) direct regulation among core factors, and (3) feed-forward transcriptional control.
 > Coltron vs CRC Mapper 
