@@ -1,7 +1,8 @@
 ## core transcriptional regulatory circuitry (CRC)
 Core transcriptional regulatory circuitries in cancer
 > Key features of CRC include (1) self-regulated expression of each core TF, (2) direct regulation among core factors, and (3) feed-forward transcriptional control.
-> Lin et al. [[26](https://www.nature.com/articles/s41388-020-01459-w#ref-CR26)] developed a “Coltron” python package (https://pypi.org/project/coltron), which quantified degree of inward (IN) and outward (OUT) regulation of SE-regulated TFs (NODEs) across putative nucleosome-free regions (NFRs) of their constituent enhancers.
+> Coltron vs CRC Mapper 
+![image](https://user-images.githubusercontent.com/23003112/194879216-df823be1-3329-4f2d-a667-553972052bde.png)
 
 
 NatComm2021, Multiple roles of H2A.Z in regulating promoter chromatin architecture in human cells
