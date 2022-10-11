@@ -2,6 +2,11 @@
 ### call SE
 cloudROSE https://www.sciencedirect.com/science/article/pii/S221501612030385X
 
+https://github.com/younglab/CRCmapper
+
+Aberrant super-enhancer landscape reveals core transcriptional regulatory circuitry in lung adenocarcinoma
+> ROSE, CRCMapper were used 
+
 Core transcriptional regulatory circuitries in cancer
 > Key features of CRC include (1) self-regulated expression of each core TF, (2) direct regulation among core factors, and (3) feed-forward transcriptional control.
 > Coltron vs CRC Mapper 
