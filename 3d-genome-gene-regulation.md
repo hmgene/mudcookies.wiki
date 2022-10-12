@@ -11,7 +11,9 @@ Cell2013Young, Master transcription factors and mediator establish super-enhance
 
 NatGen2019Lander, Activity-by-contact model of enhancer–promoter regulation from thousands of CRISPR perturbations
 > https://github.com/broadinstitute/ABC-Enhancer-Gene-Prediction
-| ![image](https://user-images.githubusercontent.com/23003112/195414236-4f903ed5-5ec8-4565-a78e-6ce019f34657.png) |![image](https://user-images.githubusercontent.com/23003112/195414740-31a0a6ae-406d-4e3e-aca0-c143ddea7cfd.png)|
+
+| :-: | :-: |
+| ![image](https://user-images.githubusercontent.com/23003112/195414236-4f903ed5-5ec8-4565-a78e-6ce019f34657.png) | ![image](https://user-images.githubusercontent.com/23003112/195414740-31a0a6ae-406d-4e3e-aca0-c143ddea7cfd.png) |
 
 
 ### CRC Callers
