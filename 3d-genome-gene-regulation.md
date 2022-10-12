@@ -1,11 +1,16 @@
 ## core transcriptional regulatory circuitry (CRC)
-### call SE
+### Super Enhancer Callers
+
 Cell2013Young, Master transcription factors and mediator establish super-enhancers at key cell identity genes
 > ROSE
 
 cloudROSE https://www.sciencedirect.com/science/article/pii/S221501612030385X
 
-https://github.com/younglab/CRCmapper
+### CRC Callers
+
+GR2016Young, Models of human core transcriptional regulatory circuitries
+> CRCMapper
+> https://github.com/younglab/CRCmapper
 
 Aberrant super-enhancer landscape reveals core transcriptional regulatory circuitry in lung adenocarcinoma
 > ROSE, CRCMapper were used 
