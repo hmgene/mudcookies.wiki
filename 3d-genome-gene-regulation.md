@@ -26,6 +26,8 @@ Core transcriptional regulatory circuitries in cancer
 > Key features of CRC include (1) self-regulated expression of each core TF, (2) direct regulation among core factors, and (3) feed-forward transcriptional control.
 > Coltron vs CRC Mapper 
 ![image](https://user-images.githubusercontent.com/23003112/194879216-df823be1-3329-4f2d-a667-553972052bde.png)
+![image](https://user-images.githubusercontent.com/23003112/195414593-6043cc7e-22c9-4eba-bfaf-0b1ec90cce62.png)
+
 
 Active medulloblastoma enhancers reveal subgroup-specific cellular origins
 > coltron
