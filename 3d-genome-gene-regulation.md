@@ -3,6 +3,7 @@
 
 Cell2013Young, Master transcription factors and mediator establish super-enhancers at key cell identity genes
 > ROSE
+> https://github.com/younglab/ROSE
 > cloudROSE https://www.sciencedirect.com/science/article/pii/S221501612030385X
 
 NatGen2019Lander, Activity-by-contact model of enhancer–promoter regulation from thousands of CRISPR perturbations
