@@ -1,3 +1,6 @@
+A Survey on Data Collection for Machine Learning
+> Data acquisition includes sharing, augmentation and generation. Current trend requires more about generation considering crowdsourcing and regenerative GAN synthetic data
+
 $2.00/Gb, which yields a roughly $200 human genome (including the clustering, the sequencing and the primary and secondary analysis.) https://www.genengnews.com/companies/illumina/illumina-reveals-new-high-throughput-instrument-novaseq-x/
 
 Summary of data sharing issues
