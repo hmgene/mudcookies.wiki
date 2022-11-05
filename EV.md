@@ -1,3 +1,6 @@
+Small extracellular vesicles from young adipose-derived stem cells prevent frailty, improve health span, and decrease epigenetic age in old mice
+
+
 Novel, non-invasive markers for detecting therapy induced neuroendocrine differentiation in castration-resistant prostate cancer patients
 
 - 뭐라고 쓸까? https://www.nature.com/articles/s41573-022-00410-w?utm_source=facebook&utm_medium=social&utm_content=organic&utm_campaign=CONR_JRNLS_AWA1_GL_SCON_SMEDA_NATUREPORTFOLIO&fbclid=IwAR3IPJQAcCViRAnHl9aKUm1oeJnMat63dNoiY5EhfIAxAx1yTi2Fyx5TWOM
