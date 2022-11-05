@@ -1,3 +1,5 @@
+Role of Ferroptosis in Lung Diseases
+
 Periodontopathic Bacterium Fusobacterium nucleatum Affects Matrix Metalloproteinase-9 Expression in Human Alveolar Epithelial Cells and Mouse Lung
 https://iv.iiarjournals.org/content/36/2/649
 >  In A549 cells, F. nucleatum induced production of MMP9 protein and mRNA in a density-dependent manner; this was inhibited by inhibitors of extracellular-regulated kinase 1/2 and NF-κB, but not of p38 and Jun N-terminal protein kinase. Conclusion: F. nucleatum may contribute to the onset of pulmonary diseases via MMP9 expression through extracellular-regulated kinase 1/2 and NF-κB activation.
