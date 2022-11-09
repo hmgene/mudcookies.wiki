@@ -1,6 +1,6 @@
 ## core transcriptional regulatory circuitry (CRC)
 <details>
-<summary> ATACdb
+<summary> ATACdb </summary>
  * ATACdb https://academic.oup.com/nar/article/49/D1/D55/5943839
 </details>
 
