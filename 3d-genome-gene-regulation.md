@@ -1,4 +1,10 @@
 ## core transcriptional regulatory circuitry (CRC)
+<details>
+###DB
+- ATACdb https://academic.oup.com/nar/article/49/D1/D55/5943839
+
+</details>
+
 ### CRC Lung
 Aberrant super-enhancer landscape reveals core transcriptional regulatory circuitry in lung adenocarcinoma
 
