@@ -6,3 +6,5 @@ The file usually has something like this:
 
 
 [pinetwork/pi-node-docker:latest](https://github.com/hmgene/mudcookies/wiki/pi-node/_edit)
+
+https://github.com/pi-node/instructions/wiki/(EN)-Opening-the-Ports-Issues
