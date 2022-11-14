@@ -1,3 +1,6 @@
+## Epi-Spatial
+Spatially resolved epigenomic profiling of single cells in complex tissues
+
 
 ## Gene Regulatory Model (GRM)
 The adapted Activity-By-Contact model for enhancer-gene assignment and
