@@ -1,0 +1,1 @@
+https://github.com/wittler-github/AI-in-drug-discovery/tree/main/Lecture%208
