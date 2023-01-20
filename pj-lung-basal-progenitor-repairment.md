@@ -1,3 +1,6 @@
+cell,Temporal control of PDGFRα regulates the fibroblast-to-myofibroblast transition in wound healing
+- PDGFR vs TGFb : PDGFR->RAC1->SRF->fibroblast vs TGVb -> ACTIN -> ( MRTF + SRF + SMAD) -> ACTA2 -> myofibroblasts 
+
 Lineage tracing reveals the phylodynamics,plasticity, and paths of tumor evolution
 - mouse model of lung cancer capable of continuous lineage tracing with single-cell RNA-seq readout.
 
