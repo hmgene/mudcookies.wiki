@@ -1,3 +1,6 @@
+node 설치법
+- https://blog.naver.com/presiddd/222699727403
+
 C:\Users\{your user name folder}\AppData\Roaming\Pi Network\
 
 The file usually has something like this:
