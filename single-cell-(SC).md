@@ -1,6 +1,11 @@
+## Review
+Methods and applications for single-cell and spatial multi-omics
+
 ## Cell Models
 In silico tissue generation and power analysis for spatial omics
 
+## Database
+SODB facilitates comprehensive exploration of spatial omics data
 
 ## imputation and QC
 Zero-preserving imputation of single-cell RNA-seq data
