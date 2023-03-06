@@ -1,3 +1,7 @@
+## Cell Models
+In silico tissue generation and power analysis for spatial omics
+
+
 ## imputation and QC
 Zero-preserving imputation of single-cell RNA-seq data
 - https://www.nature.com/articles/s41467-021-27729-z
