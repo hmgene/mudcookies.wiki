@@ -1,3 +1,6 @@
+Everything is Connected: Graph Neural Networks
+
+
 [https://arxiv.org/pdf/2106.05234.pdf](https://arxiv.org/pdf/2106.05234.pdf?fbclid=IwAR3gVI5GVDFxgNuiksKCauFylzMzvN0l9CPdUq-uyNH09_9wMyVEYmZgpQk)
 > transformer 
 
