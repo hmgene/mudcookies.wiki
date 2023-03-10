@@ -1,3 +1,7 @@
+## GSEA tools 
+bubble plots
+https://www.bioinformatics.com.cn/srplot
+
 ## genome browser
 Comparative Genome Viewer (CGV), 
 https://ncbiinsights.ncbi.nlm.nih.gov/2022/07/05/cgv-beta-release/?utm_source=ncbi_facebook&utm_medium=referral&utm_campaign=cgv-beta-20220808
