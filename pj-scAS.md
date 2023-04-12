@@ -4,6 +4,9 @@
 
 [manuscript](https://docs.google.com/document/d/18iG0UUD7IZ7XP9jSWpKiUourieQxQ4j_VzSYm4YYL2I/edit)
 
+A relay velocity model infers cell-dependent RNA velocity
+https://www.nature.com/articles/s41587-023-01728-5?fbclid=IwAR2UdvHaG0NW0k9q4Kui7SFKcLoaQnEWOKqdNwOW9opGl-PvaIy4AM-t0wc
+
 https://www.nature.com/articles/s41592-023-01829-8?fbclid=IwAR13Oh-E_FffU5Er_NVIT1Xngf7o4N3VoO5tYQPrwvkCWOkR6InXBC3QYAE
 TEMPOmap enables spatiotemporally resolved transcriptomics
 
