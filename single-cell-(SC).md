@@ -30,3 +30,6 @@ https://github.com/welch-lab/MultiVelo
 Generalizing RNA velocity to transient cell states through dynamical modeling
 https://github.com/theislab/scvelo
 
+a scalable deep neural network that locally infers velocity for each cell from its neighbors
+https://github.com/GuangyuWangLab2021/cellDancer
+
