@@ -1,6 +1,7 @@
 Biological age is increased by stress and restored upon recovery
 - parabiosis  
-- DNAm clocks (DNAmPhenoAge,[14](https://www.sciencedirect.com/science/article/pii/S1550413123000931?via%3Dihub&fbclid=IwAR1_VLGvxeW5v-W8xc-1dsE1fiWlyAitq__Evrr9smBtCqDVpvgmquqaunQ#bib14) DNAmGrimAge,[15](https://www.sciencedirect.com/science/article/pii/S1550413123000931?via%3Dihub&fbclid=IwAR1_VLGvxeW5v-W8xc-1dsE1fiWlyAitq__Evrr9smBtCqDVpvgmquqaunQ#bib15) and DunedinPACE[17](https://www.sciencedirect.com/science/article/pii/S1550413123000931?via%3Dihub&fbclid=IwAR1_VLGvxeW5v-W8xc-1dsE1fiWlyAitq__Evrr9smBtCqDVpvgmquqaunQ#bib17))
+- DNAm clocks (DNAmPhenoAge,[14](https://www.sciencedirect.com/science/article/pii/S1550413123000931?via%3Dihub&fbclid=IwAR1_VLGvxeW5v-W8xc-1dsE1fiWlyAitq__Evrr9smBtCqDVpvgmquqaunQ#bib14) DNAmGrimAge,[15](https://www.sciencedirect.com/science/article/pii/S1550413123000931?via%3Dihub&fbclid=IwAR1_VLGvxeW5v-W8xc-1dsE1fiWlyAitq__Evrr9smBtCqDVpvgmquqaunQ#bib15) and DunedinPACE[17](https://www.sciencedirect.com/science/article/pii/S1550413123000931?via%3Dihub&fbclid=IwAR1_VLGvxeW5v-W8xc-1dsE1fiWlyAitq__Evrr9smBtCqDVpvgmquqaunQ#bib17)
+
 
 Identification and application of gene expression signatures associated with lifespan extension
 - [Gene expression signatures](https://www.sciencedirect.com/topics/medicine-and-dentistry/gene-expression-assay) of aging[23]
