@@ -1,4 +1,7 @@
 Biological age is increased by stress and restored upon recovery
+- the stress is carved in epigenomics
+
+Biological age is increased by stress and restored upon recovery
 - parabiosis  
 - DNAm clocks (DNAmPhenoAge,[14](https://www.sciencedirect.com/science/article/pii/S1550413123000931?via%3Dihub&fbclid=IwAR1_VLGvxeW5v-W8xc-1dsE1fiWlyAitq__Evrr9smBtCqDVpvgmquqaunQ#bib14) DNAmGrimAge,[15](https://www.sciencedirect.com/science/article/pii/S1550413123000931?via%3Dihub&fbclid=IwAR1_VLGvxeW5v-W8xc-1dsE1fiWlyAitq__Evrr9smBtCqDVpvgmquqaunQ#bib15) and DunedinPACE[17](https://www.sciencedirect.com/science/article/pii/S1550413123000931?via%3Dihub&fbclid=IwAR1_VLGvxeW5v-W8xc-1dsE1fiWlyAitq__Evrr9smBtCqDVpvgmquqaunQ#bib17)
 
