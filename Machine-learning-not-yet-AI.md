@@ -1,3 +1,6 @@
+scGPT: Towards Building a Foundation Model for Single-Cell Multi-omics Using Generative AI
+https://github.com/bowang-lab/scGPT
+
 Everything is Connected: Graph Neural Networks
 
 
