@@ -1,6 +1,9 @@
+
 Knowledge graph-enhanced molecular contrastive learning with functional prompt
 https://www.nature.com/articles/s42256-023-00654-0?fbclid=IwAR0NJM1YPzsv8QVIxQ5Xo4IxNoQqbdqVkrM-lRwhaAeOHF_1jgqP-MDqHW8
 > contrastive 
+Pre-train, Prompt, and Predict: A Systematic Survey of Prompting Methods in Natural Language Processing
+> prompting, BERT (fine-tunning promptless) vs GPT-3 (tunning-free prompting)
 
 scGPT: Towards Building a Foundation Model for Single-Cell Multi-omics Using Generative AI
 https://github.com/bowang-lab/scGPT
