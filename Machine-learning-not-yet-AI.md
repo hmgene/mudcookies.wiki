@@ -4,6 +4,9 @@ https://www.nature.com/articles/s42256-023-00654-0?fbclid=IwAR0NJM1YPzsv8QVIxQ5X
 > contrastive 
 Pre-train, Prompt, and Predict: A Systematic Survey of Prompting Methods in Natural Language Processing
 > prompting, BERT (fine-tunning promptless) vs GPT-3 (tunning-free prompting)
+https://www.nature.com/articles/s42256-022-00447-x
+> Contrastive learning
+> ![image](https://github.com/hmgene/mudcookies/assets/23003112/e557ed94-bc12-46e8-ad2c-390bb6f2823c)
 
 scGPT: Towards Building a Foundation Model for Single-Cell Multi-omics Using Generative AI
 https://github.com/bowang-lab/scGPT
