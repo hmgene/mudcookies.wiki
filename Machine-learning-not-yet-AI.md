@@ -1,3 +1,7 @@
+Graph Transformer for Recommendation
+https://arxiv.org/pdf/2306.02330.pdf?fbclid=IwAR2A4EeSC9Q9kcEJYlTch7o9hoyyBYz2Yg-76UTyyK8MTzqfpHCtDter8hY
+![image](https://github.com/hmgene/mudcookies/assets/23003112/c335e71a-9a8f-43ea-8d02-2938bf9dc205)
+
 
 Knowledge graph-enhanced molecular contrastive learning with functional prompt
 https://www.nature.com/articles/s42256-023-00654-0?fbclid=IwAR0NJM1YPzsv8QVIxQ5Xo4IxNoQqbdqVkrM-lRwhaAeOHF_1jgqP-MDqHW8
