@@ -1,3 +1,6 @@
+AtomNet PoseRanker: Enriching Ligand Pose Quality for Dynamic Proteins in Virtual High-Throughput Screens
+https://pubs.acs.org/doi/10.1021/acs.jcim.1c01250
+
 Computational approaches streamlining drug discovery https://www.nature.com/articles/s41586-023-05905-z
 - democratize the drug discovery process
 
