@@ -1,3 +1,6 @@
+## tech leaders
+https://www.youtube.com/watch?v=9AXP7tCI9PI&ab_channel=TechLead
+
 Graph Transformer for Recommendation
 https://arxiv.org/pdf/2306.02330.pdf?fbclid=IwAR2A4EeSC9Q9kcEJYlTch7o9hoyyBYz2Yg-76UTyyK8MTzqfpHCtDter8hY
 ![image](https://github.com/hmgene/mudcookies/assets/23003112/c335e71a-9a8f-43ea-8d02-2938bf9dc205)
