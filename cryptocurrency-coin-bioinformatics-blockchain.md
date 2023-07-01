@@ -1,3 +1,5 @@
+Modeling innovation in the cryptocurrency ecosystem
+
 
 ![image](https://user-images.githubusercontent.com/23003112/221367656-aadadde5-3926-4fa8-82e0-a360cb39bcec.png)
 
