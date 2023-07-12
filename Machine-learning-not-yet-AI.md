@@ -1,4 +1,9 @@
-## tech leaders
+### GPT-programming
+https://github.com/ricklamers/gpt-code-ui
+
+
+### Others
+tech leader's 
 https://www.youtube.com/watch?v=9AXP7tCI9PI&ab_channel=TechLead
 
 Graph Transformer for Recommendation
