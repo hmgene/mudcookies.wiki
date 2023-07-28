@@ -1,3 +1,5 @@
+https://huggingface.co/learn/nlp-course
+
 ### GPT-programming
 https://github.com/ricklamers/gpt-code-ui
 
