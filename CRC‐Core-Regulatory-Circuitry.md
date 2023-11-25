@@ -1,4 +1,6 @@
 ## core transcriptional regulatory circuitry (CRC)
+
+
 <details>
 <summary> ATACdb </summary>
  * ATACdb https://academic.oup.com/nar/article/49/D1/D55/5943839
@@ -6,6 +8,9 @@
 
 ### CRC Lung
 Aberrant super-enhancer landscape reveals core transcriptional regulatory circuitry in lung adenocarcinoma
+
+## CRC mascle 
+Genomic and Epigenetic Changes Drive Aberrant Skeletal Muscle Differentiation in Rhabdomyosarcoma
 
 ### Super Enhancer Callers
 
