@@ -9,8 +9,10 @@
 ### CRC Lung
 Aberrant super-enhancer landscape reveals core transcriptional regulatory circuitry in lung adenocarcinoma
 
-## CRC mascle 
+
+## CRC Muscle 
 Genomic and Epigenetic Changes Drive Aberrant Skeletal Muscle Differentiation in Rhabdomyosarcoma
+
 
 ### Super Enhancer Callers
 
