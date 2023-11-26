@@ -4,19 +4,19 @@
 - dbCoRC http://dbcorc.cam-su.cn/ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5753200/
 - ATACdb https://academic.oup.com/nar/article/49/D1/D55/5943839 
 
-<details>
-<summary> ATACdb </summary>
- * ATACdb https://academic.oup.com/nar/article/49/D1/D55/5943839
-</details>
+## cell/tissue-type determinants
+
+Promoter/enhancer-based controllability of regulatory networks
 
 ### CRC Lung
 Aberrant super-enhancer landscape reveals core transcriptional regulatory circuitry in lung adenocarcinoma
 
 
-## CRC Muscle 
+### CRC Muscle 
 Genomic and Epigenetic Changes Drive Aberrant Skeletal Muscle Differentiation in Rhabdomyosarcoma
 
 
+## Methods
 ### Super Enhancer Callers
 
 Cell2013Young, Master transcription factors and mediator establish super-enhancers at key cell identity genes
