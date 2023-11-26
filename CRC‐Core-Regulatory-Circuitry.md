@@ -1,5 +1,8 @@
-## core transcriptional regulatory circuitry (CRC)
-
+## dbs 
+- CRCdb https://bio.liclab.net/crcdb/index.html
+- ATACdb https://academic.oup.com/nar/article/49/D1/D55/5943839
+- dbCoRC http://dbcorc.cam-su.cn/ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5753200/
+- ATACdb https://academic.oup.com/nar/article/49/D1/D55/5943839 
 
 <details>
 <summary> ATACdb </summary>
