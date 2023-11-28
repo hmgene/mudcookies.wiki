@@ -8,6 +8,9 @@
 
 Promoter/enhancer-based controllability of regulatory networks
 
+SCENIC+: single-cell multiomic inference of enhancers and gene regulatory networks
+> enhancer-driven GRNs (eGRNs).
+
 ### CRC Lung
 Aberrant super-enhancer landscape reveals core transcriptional regulatory circuitry in lung adenocarcinoma
 
@@ -17,6 +20,10 @@ Genomic and Epigenetic Changes Drive Aberrant Skeletal Muscle Differentiation in
 
 
 ## Methods
+
+### String hashing
+https://cp-algorithms.com/string/string-hashing.html
+
 ### Super Enhancer Callers
 
 Cell2013Young, Master transcription factors and mediator establish super-enhancers at key cell identity genes
