@@ -4,6 +4,10 @@ Methods and applications for single-cell and spatial multi-omics
 ## Cell Models
 In silico tissue generation and power analysis for spatial omics
 
+Integrating spatial and single-cell transcriptomics data using deep generative models with SpatialScope
+$$ 
+\log p ({{{{{{{{\bf{X}}}}}}}}}^{(t)}\| {{{{{{{\bf{y}}}}}}}},\, {k}_{1},\, {k}_{2})\,=\,\log p({{{{{{{\bf{y}}}}}}}}\| {{{{{{{{\bf{X}}}}}}}}}^{(t)},\, {k}_{1},\, {k}_{2})\,+\log p({{{{{{{{\bf{x}}}}}}}}}_{1}^{(t)}\| {k}_{1})+\log p({{{{{{{{\bf{x}}}}}}}}}_{2}^{(t)}\| {k}_{2})-\log p({{{{{{{\bf{y}}}}}}}}\| {k}_{1},\, {k}_{2}) $$
+
 ## Database
 SODB facilitates comprehensive exploration of spatial omics data
 
