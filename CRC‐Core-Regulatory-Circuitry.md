@@ -18,6 +18,8 @@ Aberrant super-enhancer landscape reveals core transcriptional regulatory circui
 ### CRC Muscle 
 Genomic and Epigenetic Changes Drive Aberrant Skeletal Muscle Differentiation in Rhabdomyosarcoma
 
+### Other applications
+Single-cell, whole-embryo phenotyping of mammalian developmental disorders
 
 ## Methods
 
