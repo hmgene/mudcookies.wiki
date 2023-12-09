@@ -1,3 +1,8 @@
+## Background
+Core Transcriptional Regulatory Circuitry in Human Embryonic Stem Cells
+- OCT4, SOX2 and NANOC form a regulatory circuitry consisting of autoregulatory and feedforward loops in ES cell development
+
+
 ## dbs 
 - CRCdb https://bio.liclab.net/crcdb/index.html
 - ATACdb https://academic.oup.com/nar/article/49/D1/D55/5943839
