@@ -1,3 +1,5 @@
+https://unfinishedgod.netlify.app/2023/12/16/langchain-pdf-streamlit/
+
 https://github.com/microsoft/AI-For-Beginners
 
 
