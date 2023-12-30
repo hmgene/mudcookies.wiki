@@ -1,3 +1,5 @@
+JOINTLY: interpretable joint clustering of single-cell transcriptomes
+
 ## Banchmark 
 Benchmarking atlas-level data integration in single-cell genomics
 >https://pubmed.ncbi.nlm.nih.gov/34949812/
