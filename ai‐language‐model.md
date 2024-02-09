@@ -1,3 +1,6 @@
+https://github.com/teddylee777/langchain-kr?tab=readme-ov-file
+![image](https://github.com/hmgene/mudcookies/assets/23003112/dfffa35a-f27f-43ad-9f59-6cf435412427)
+
 https://unfinishedgod.netlify.app/2023/12/16/langchain-pdf-streamlit/
 ![image](https://github.com/hmgene/mudcookies/assets/23003112/b8d9e7b8-19d4-4cee-9ca9-31c686c7d66a)
 
