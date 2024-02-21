@@ -1,3 +1,6 @@
+CAR T cell trogocytosis and cooperative killing regulate tumour antigen escape
+https://www.nature.com/articles/s41586-019-1054-1
+
 [Junsang Doh](https://www.facebook.com/junsang.doh?__cft__[0]=AZWy5lJh9LwmrArYvxAPrlCN4Y-Zg8UUFehHeIdoqvW20_1HRgHbZe--7pE8weatl0-ttOKhZL9OXODOoKC6yAvg10l6OhpH5xkFfQ6k5LwGioHTm0wNK2NYjfJaNnUHl6E&__tn__=-UC%2CP-R)
 
 
