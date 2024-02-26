@@ -12,4 +12,7 @@ cd coreA
         url = https://<youraccount>:<token>@github.com/hmgene/coreA.git
         fetch = +refs/heads/*:refs/remotes/origin/*
 git pull
+
+## save and avoid reenterring
+git config credential.helper store
 ```
