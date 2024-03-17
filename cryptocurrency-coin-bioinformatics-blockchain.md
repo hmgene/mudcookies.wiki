@@ -1,3 +1,7 @@
+Storing and analyzing a genome on a blockchain
+
+Coinami: A Cryptocurrency with DNA Sequence Alignment as Proof-of-work
+
 Modeling innovation in the cryptocurrency ecosystem
 
 
