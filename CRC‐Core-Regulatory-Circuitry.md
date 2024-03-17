@@ -1,3 +1,6 @@
+## To read
+- Dissection of a CTCF topological boundary uncovers principles of enhancer-oncogene regulation
+
 ## Background
 Core Transcriptional Regulatory Circuitry in Human Embryonic Stem Cells
 - OCT4, SOX2 and NANOC form a regulatory circuitry consisting of autoregulatory and feedforward loops in ES cell development
