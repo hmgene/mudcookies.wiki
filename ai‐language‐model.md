@@ -1,3 +1,6 @@
+Large language models in bioinformatics: applications and perspectives
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10802675/
+
 A Comprehensive Overview of Large Language Models
 [https://arxiv.org/abs/2307.06435](https://arxiv.org/abs/2307.06435?fbclid=IwAR2IbKyH8qZJ3C-8mEibbOGpIeLBHp_yFWqhg5W63Z9aSKGZ442KvZIXOkI)
 ![image](https://github.com/hmgene/mudcookies/assets/23003112/06a5010f-09ff-4f70-94f2-b648121ade16)
